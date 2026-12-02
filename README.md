@@ -1,39 +1,33 @@
-# Kaki EQ — Página Web Oficial de Promoción y Descarga 🎵
+# Kaki EQ — Página Web Oficial de Promoción y Descarga (v2.0.2)
 
-Sitio web responsivo y moderno diseñado con la identidad visual y estilo de **Kaki EQ**, el reproductor de audio de alta fidelidad con motor DirectX BASS y diseño nativo Fluent / WinUI 3 para Windows 11 y 10.
+Sitio web responsivo y fluido diseñado con la estética **WinUI 3 / Fluent Design** de **Kaki EQ**, el reproductor offline de alta fidelidad para Windows 11 y 10 con motor DirectX BASS de 32 bits, WASAPI Exclusive bit-perfect, espectro FFT en vivo, Constelación Armónica 2D, Kronatl y Modo Karaoke IA.
 
 ---
 
-## 🚀 Características de la Página Web
+## 🚀 Qué incluye la web
 
 - **Diseño WinUI 3 Fluent / Mica:**
-  - Fondos translúcidos con efecto acrílico (`backdrop-filter: blur`), bordes con brillos púrpuras neón (`#BB86FC`) y cian (`#03DAC6`).
-  - Soporte completo para **Tema Oscuro (Dark Mode)** y **Tema Claro (Light Mode)** con persistencia en `localStorage`.
-  - Animaciones fluidas a 60+ FPS, efectos de iluminación ambiental y micro-interacciones.
+  - Superficies translúcidas (`backdrop-filter: blur`), iluminación ambiental púrpura (`#BB86FC`) y cian (`#03DAC6`), más **Modo Oscuro / Claro** persistente con logotipo adaptativo.
+  - Animaciones fluidas mediante `IntersectionObserver` (respetando `prefers-reduced-motion`).
 
-- **Simulador Interactivo del Ecualizador DSP de 10 Bandas:**
-  - Controles deslizantes verticales para las 10 frecuencias exactas de la aplicación: `32Hz`, `64Hz`, `125Hz`, `250Hz`, `500Hz`, `1kHz`, `2kHz`, `4kHz`, `8kHz`, `16kHz`, además del control de Ganancia (**PREAMP**).
-  - **Curva de Respuesta de Frecuencia DSP en Tiempo Real:** Renderizada en `<canvas>` con interpolación cúbica spline Hermite / Catmull-Rom y gradientes luminiscentes.
-  - Perfiles preconfigurados: *Plano*, *Refuerzo de Bajos*, *Rock*, *Claridad Vocal*, *Brillo & Aire*, *Club / Electrónica*, *Pop* y *Jazz*.
-  - Tarjetas de mejora rápida: *Refuerzo de Bajos* (+6 dB), *Claridad Vocal* (+4 dB) y *Brillo & Aire* (+5 dB).
-  - **Audio Demo con Web Audio API:** Permite reproducir un bucle musical sintetizado en el navegador y escuchar en tiempo real cómo los 10 nodos `BiquadFilterNode` modifican el sonido.
+- **Simulador Interactivo del Ecualizador DSP (10 Bandas + FFT + Destino por Salida):**
+  - Sliders verticales WinUI 3 cross-browser (`32Hz` a `16kHz` + `PREAMP`, rango `-15 dB` a `+15 dB`, doble clic para restablecer a `0 dB` y control por teclado).
+  - Selector de **Destino DSP** (*Master*, *Altavoces*, *Auriculares Cable*, *Bluetooth*) donde cada dispositivo guarda su propia curva.
+  - **Curva DSP Spline + Espectro FFT 1024 pts en tiempo real** usando Web Audio API (`BiquadFilterNode` + `AnalyserNode`).
+  - Perfiles oficiales (`Plano`, `Bass Boost`, `Rock`, `Pop`, `Jazz`, `Voz / Podcast`, `Electrónica`) y mejoras rápidas (*Refuerzo de Bajos*, *Claridad Vocal*, *Brillo & Aire*).
+  - **Prueba de audio local:** reproduce la base sintetizada integrada o carga cualquier archivo de audio de tu PC en el navegador (100% local) para oír el ecualizador y ver el FFT al instante.
 
-- **Mockup Interactivo de la Aplicación:**
-  - Marco de ventana WinUI 3 con pestañas interactivas para previsualizar diferentes pantallas (*Inicio*, *Ecualizador*, *Now Playing / Letras*, *Mini-Player*).
-  - Widget flotante Picture-in-Picture con animación suave de elevación.
+- **Vista Previa Interactiva y Galería Completa (33 Capturas Oficiales):**
+  - Mockup de ventana WinUI 3 en el Hero con 7 pestañas (*Inicio*, *EQ + FFT*, *Reproductor*, *Karaoke IA*, *Constelación*, *Kronatl*, *Mini-Player*).
+  - Galería completa con las **33 capturas oficiales**, filtros por categoría, encuadre sin recortes para widgets/menús compactos y visor modal Lightbox con soporte táctil (swipe) y teclado.
 
-- **Galería de Capturas con Modal Lightbox a Pantalla Completa:**
-  - Filtros por categoría (*Pantalla Principal*, *Ecualizador DSP*, *Mini-Player*, *Biblioteca*, *Metadatos & Sistema*).
-  - Visor modal con navegación mediante botones y teclado (flechas izquierda/derecha y tecla Escape).
-
-- **Hub de Descarga Directa del Instalador:**
-  - Enlace directo al ejecutable oficial: `downloads/KakiEQ_Setup_v1.0.exe` (68.5 MB).
-  - Verificación de integridad con código hash **SHA-256** y botón para copiar con un solo clic:
+- **Hub de Descarga Directa Oficial (v2.0.2):**
+  - Instalador: `downloads/KakiEQ_Setup_v2.0.2.exe` (`72.0 MB`, x64).
+  - Verificación de integridad **SHA-256** copiable con un clic:
+    ```text
+    E89DC8E8D3B920EA74B667829E5D0AC8801B27E4328B99353F5CF62C4D727E05
     ```
-    D85137F3849741E1CC94222155AE8A0B2163A72A02C433B01A076B4C08896C5D
-    ```
-  - Guía visual en 3 sencillos pasos para instalar en Windows.
-  - Sección de Preguntas Frecuentes (FAQ) desplegable con animación acordeón.
+  - Notas de lanzamiento de la versión `v2.0.2`, ficha técnica y preguntas frecuentes.
 
 ---
 
@@ -41,56 +35,24 @@ Sitio web responsivo y moderno diseñado con la identidad visual y estilo de **K
 
 ```text
 Descarga-KakiEQ/
-│
-├── index.html                     # Estructura semántica HTML5
-│
-├── css/
-│   └── styles.css                 # Sistema de diseño WinUI 3, temas claro/oscuro y animaciones
-│
+├── index.html                     # Estructura HTML5 y las 33 capturas
+├── css/styles.css                 # Sistema WinUI 3, sliders, temas y responsividad
 ├── js/
-│   ├── equalizer-simulator.js     # Simulador DSP de 10 bandas con Web Audio API y Canvas Spline
-│   └── main.js                    # Temas, pestañas de previsualización, lightbox y acordeones
-│
+│   ├── equalizer-simulator.js     # Simulador 10 bandas, FFT 1024 pts y perfiles por salida
+│   └── main.js                    # Tema, Hero tabs, galería, lightbox swipe y animaciones
 ├── assets/
-│   ├── brand/                     # Logotipos oficiales e iconos de Kaki EQ y CFJyA
-│   │   ├── Kaki_Oficial_Blanco.png
-│   │   ├── Kaki_Oficial_Negro.png
-│   │   ├── CY_L_Oficial_Transparente.png
-│   │   └── favicon.ico
-│   │
-│   └── screenshots/               # Capturas oficiales de alta resolución (1920x1024)
-│       ├── Home.png
-│       ├── Equalizer.png
-│       ├── NowPlaying.png
-│       ├── Mini-player_1.png
-│       ├── Mini-player_2.png
-│       ├── Mini-player_3.png
-│       ├── Album.png
-│       ├── Artist_Detail.png
-│       ├── Metadata_1.png
-│       └── WindowsControls.png
-│
+│   ├── brand/                     # Logotipos blanco/negro oficiales, CFJyA y favicon
+│   └── screenshots/               # 33 capturas oficiales actualizadas de Kaki EQ v2.0.2
 └── downloads/
-    └── KakiEQ_Setup_v1.0.exe      # Instalador oficial para Windows (x64)
+    └── KakiEQ_Setup_v2.0.2.exe    # Instalador oficial para Windows (x64)
 ```
 
 ---
 
-## 🌐 Cómo Visualizar la Página Web
+## 🌐 Cómo Visualizar Localmente
 
-La web está construida con tecnologías nativas modernas (**HTML5, CSS3 y JavaScript ES6+**) con cero dependencias de compilación:
-
-1. **Apertura Directa:** Haz doble clic sobre el archivo `index.html` para abrirlo en cualquier navegador web moderno (Edge, Chrome, Firefox, Brave, Safari, etc.).
-2. **Servidor Local (Opcional):**
-   - Con Python: `python -m http.server 8080` y abrir `http://localhost:8080`
-   - Con VS Code: Clic derecho en `index.html` &rarr; *Open with Live Server*
-   - Con npx: `npx serve .`
-
----
-
-## 💻 Compatibilidad del Instalador de Kaki EQ
-
-- **Sistemas Operativos:** Windows 11 / Windows 10 (Compilación 19041 o superior)
-- **Arquitectura:** 64 bits (x64)
-- **Formatos Soportados:** `.mp3`, `.flac`, `.wav`, `.m4a`, `.aac`, `.ogg`, `.opus`, `.wma`
-- **Desarrollador:** CFJyA
+```powershell
+cd c:\Users\W11\source\repos\Descarga-KakiEQ
+python -m http.server 8080
+```
+Luego abre `http://localhost:8080` en tu navegador (o abre `index.html` directamente).

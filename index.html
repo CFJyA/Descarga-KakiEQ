@@ -3,18 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Kaki EQ — El Reproductor de Música Moderno con Ecualizador DSP para Windows</title>
-  
+  <title>Kaki EQ — Reproductor de Audio Hi-Res, Ecualizador DSP y Mezcla Armónica para Windows</title>
+
   <!-- Meta SEO -->
-  <meta name="description" content="Kaki EQ v2.0 es el reproductor de audio moderno para Windows 11 y 10. Diseñado en WinUI 3 Fluent con ecualizador DSP de 10 bandas, motor BASS DirectX, WASAPI Exclusive, Stem Morphing Crossfade, Constelación Armónica 2D, Kronatl y modo Karaoke IA.">
-  <meta name="keywords" content="Kaki EQ, reproductor de musica, ecualizador DSP, windows 11, winui 3, karaoke ai, bass audio, wasapi exclusive, stem crossfade, kronatl, constelacion armonica, reproductor flac">
+  <meta name="description" content="Kaki EQ v2.0.2 es el reproductor offline para Windows 11 y 10 con ecualizador DSP de 10 bandas por dispositivo, espectro FFT de 1024 pts, WASAPI Exclusive bit-perfect, Stem-Morphing Crossfade, Constelación Armónica 2D, Kronatl y Karaoke IA en 0 ms.">
+  <meta name="keywords" content="Kaki EQ, reproductor de musica windows, ecualizador DSP 10 bandas, wasapi exclusive, stem morphing, constelacion armonica camelot, kronatl, karaoke ia, bass audio, winui 3, flac hi-res">
   <meta name="author" content="CFJyA">
   <meta name="theme-color" content="#121212">
 
   <!-- OpenGraph / Social -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Kaki EQ — Reproductor de Música Moderno para Windows">
-  <meta property="og:description" content="Ecualización paramétrica de 10 bandas, motor de audio BASS de alta fidelidad, modo karaoke y diseño WinUI 3 Fluent.">
+  <meta property="og:title" content="Kaki EQ v2.0.2 — Fidelidad de Estudio y Mezcla Armónica en tu Windows">
+  <meta property="og:description" content="DSP 32-bit float, espectro FFT en vivo, salidas simultáneas a bocinas y Bluetooth, Constelación Camelot 2D, Kronatl offline y Karaoke IA en 0 ms. Gratis y sin anuncios.">
   <meta property="og:image" content="assets/brand/Kaki_Oficial_Blanco.png">
 
   <!-- Favicon -->
@@ -27,7 +27,7 @@
 <body>
 
   <!-- Ambient Light Orbs & Mesh Overlay -->
-  <div class="ambient-background">
+  <div class="ambient-background" aria-hidden="true">
     <div class="glow-orb glow-orb-1"></div>
     <div class="glow-orb glow-orb-2"></div>
     <div class="glow-orb glow-orb-3"></div>
@@ -38,7 +38,8 @@
   <header class="navbar">
     <a href="#inicio" class="nav-brand" aria-label="Kaki EQ Inicio">
       <div class="nav-logo-box">
-        <img src="assets/brand/Kaki_Oficial_Blanco.png" alt="Kaki EQ Logo" class="nav-logo-img">
+        <img src="assets/brand/Kaki_Oficial_Blanco.png" alt="Kaki EQ Logo" class="nav-logo-img logo-dark-theme">
+        <img src="assets/brand/Kaki_Oficial_Negro.png" alt="Kaki EQ Logo" class="nav-logo-img logo-light-theme">
       </div>
       <div class="nav-brand-text">
         <div class="brand-title">
@@ -50,26 +51,23 @@
     </a>
 
     <!-- Desktop Navigation Links -->
-    <nav>
+    <nav aria-label="Navegación principal">
       <ul class="nav-links">
         <li><a href="#inicio" class="nav-link active">Inicio</a></li>
         <li><a href="#ecualizador" class="nav-link">Ecualizador DSP</a></li>
         <li><a href="#funciones" class="nav-link">Funciones</a></li>
-        <li><a href="#galeria" class="nav-link">Capturas</a></li>
-        <li><a href="#especificaciones" class="nav-link">Especificaciones</a></li>
+        <li><a href="#galeria" class="nav-link">Capturas (33)</a></li>
+        <li><a href="#especificaciones" class="nav-link">Ficha Técnica</a></li>
         <li><a href="#descargar" class="nav-link">Descargar</a></li>
       </ul>
     </nav>
 
-    <!-- Nav Actions (Theme Switcher + Download Pill) -->
+    <!-- Nav Actions -->
     <div class="nav-actions">
-      <!-- Theme Toggle Button -->
-      <button id="themeToggleBtn" class="theme-toggle-btn" aria-label="Cambiar tema claro / oscuro" title="Cambiar tema">
-        <!-- Moon Icon (Dark Mode active) -->
+      <button id="themeToggleBtn" class="theme-toggle-btn" type="button" aria-label="Cambiar tema claro / oscuro" title="Cambiar tema">
         <svg class="theme-icon-dark" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
           <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
         </svg>
-        <!-- Sun Icon (Light Mode active) -->
         <svg class="theme-icon-light" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
           <circle cx="12" cy="12" r="5"></circle>
           <line x1="12" y1="1" x2="12" y2="3"></line>
@@ -83,16 +81,14 @@
         </svg>
       </button>
 
-      <!-- Download Button in Navbar -->
       <a href="downloads/KakiEQ_Setup_v2.0.2.exe" download="KakiEQ_Setup_v2.0.2.exe" class="btn-nav-download" title="Descargar instalador oficial v2.0.2 para Windows">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
           <path d="M0 3.449L9.75 2.1v9.451H0m10.949-9.602L24 0v11.4H10.949M0 12.6h9.75v9.451L0 20.699M10.949 12.6H24V24l-12.951-1.801"/>
         </svg>
         <span>Descargar v2.0.2</span>
       </a>
 
-      <!-- Mobile Hamburger Button -->
-      <button id="mobileMenuBtn" class="mobile-menu-btn" aria-label="Abrir menú de navegación">
+      <button id="mobileMenuBtn" class="mobile-menu-btn" type="button" aria-label="Abrir menú de navegación" aria-expanded="false">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
           <line x1="3" y1="12" x2="21" y2="12"></line>
           <line x1="3" y1="6" x2="21" y2="6"></line>
@@ -103,14 +99,14 @@
   </header>
 
   <!-- Mobile Drawer Menu -->
-  <div id="mobileDrawer" class="mobile-drawer">
+  <div id="mobileDrawer" class="mobile-drawer" role="dialog" aria-label="Menú móvil">
     <ul class="mobile-drawer-links">
       <li><a href="#inicio" class="mobile-drawer-link">Inicio</a></li>
-      <li><a href="#ecualizador" class="mobile-drawer-link">Ecualizador DSP</a></li>
-      <li><a href="#funciones" class="mobile-drawer-link">Funciones</a></li>
-      <li><a href="#galeria" class="mobile-drawer-link">Galería de Capturas</a></li>
-      <li><a href="#especificaciones" class="mobile-drawer-link">Especificaciones</a></li>
-      <li><a href="#descargar" class="mobile-drawer-link">Descargar Aplicación</a></li>
+      <li><a href="#ecualizador" class="mobile-drawer-link">Ecualizador DSP + FFT</a></li>
+      <li><a href="#funciones" class="mobile-drawer-link">Funciones Pro &amp; Prácticas</a></li>
+      <li><a href="#galeria" class="mobile-drawer-link">Galería Completa (33 Capturas)</a></li>
+      <li><a href="#especificaciones" class="mobile-drawer-link">Ficha Técnica</a></li>
+      <li><a href="#descargar" class="mobile-drawer-link">Descargar Kaki EQ v2.0.2</a></li>
     </ul>
 
     <a href="downloads/KakiEQ_Setup_v2.0.2.exe" download="KakiEQ_Setup_v2.0.2.exe" class="btn btn-primary btn-lg" style="width: 100%;">
@@ -132,20 +128,23 @@
           <div class="hero-content">
             <div class="pill-badge">
               <span class="pill-badge-dot"></span>
-              <span>Versión Oficial 2.0.2 Lanzada • Portadas 1:1, Reflow Fluido &amp; Editor Metadatos/LRC</span>
+              <span>v2.0.2 Oficial • WinUI 3 Fluent • BASS 32-bit DSP</span>
             </div>
 
             <h1 class="hero-title">
-              Tu música con <span class="gradient-text">fidelidad de estudio</span> y mezcla armónica inteligente.
+              Sonido con <span class="gradient-text">fidelidad de estudio</span>, sin rollos complicados.
             </h1>
 
             <p class="hero-description">
-              El reproductor multimedia offline de próxima generación para Windows 11 y 10.
-              Equipado con ecualizador paramétrico DSP de 10 bandas, motor DirectX BASS con <strong>WASAPI Exclusive</strong>,
-              <strong>Stem Morphing Crossfade</strong>, <strong>Constelación Armónica 2D (Camelot &times; BPM)</strong>,
-              <strong>Kronatl</strong> (tu códice musical estacional), espectro FFT en tiempo real, Modo Karaoke IA en 0 ms,
-              carga ultrarrápida de bibliotecas y mini-reproductor flotante.
+              El reproductor offline para Windows 11 y 10 que une lo mejor de dos mundos: arquitectura audiófila con motor DirectX BASS de 32 bits en coma flotante, <strong>WASAPI Exclusive bit-perfect</strong>, normalización <strong>-14 LUFS</strong> y analizador <strong>FFT de 1024 pts</strong>; junto a herramientas pensadas para disfrutar al momento.
             </p>
+
+            <div class="hero-colloquial-note">
+              <span>🎧</span>
+              <span>
+                <strong>En corto:</strong> ¿Solo quieres darle play a tus rolas y que suenen brutal sin pagar mensualidades ni aguantar anuncios? Aquí tienes ecualizador por cada audífono, karaoke con IA en un clic, mezclas tipo DJ automáticas y hasta tu propio resumen musical <em>Kronatl</em>.
+              </span>
+            </div>
 
             <div class="hero-actions">
               <a href="downloads/KakiEQ_Setup_v2.0.2.exe" download="KakiEQ_Setup_v2.0.2.exe" class="btn btn-primary btn-lg">
@@ -154,7 +153,7 @@
                     <path d="M0 3.449L9.75 2.1v9.451H0m10.949-9.602L24 0v11.4H10.949M0 12.6h9.75v9.451L0 20.699M10.949 12.6H24V24l-12.951-1.801"/>
                   </svg>
                 </span>
-                <span>Descargar Gratis para Windows</span>
+                <span>Descargar Gratis (v2.0.2)</span>
               </a>
 
               <a href="#ecualizador" class="btn btn-secondary btn-lg">
@@ -169,7 +168,7 @@
                   <circle cx="12" cy="10" r="2"></circle>
                   <circle cx="20" cy="14" r="2"></circle>
                 </svg>
-                <span>Probar Simulador</span>
+                <span>Jugar con el EQ en Vivo</span>
               </a>
             </div>
 
@@ -181,7 +180,7 @@
                   <polyline points="7 10 12 15 17 10"></polyline>
                   <line x1="12" y1="15" x2="12" y2="3"></line>
                 </svg>
-                <span>72.0 MB (Instalador x64)</span>
+                <span>72.0 MB • Instalador x64</span>
               </div>
               <div class="meta-item">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -189,13 +188,13 @@
                   <line x1="8" y1="21" x2="16" y2="21"></line>
                   <line x1="12" y1="17" x2="12" y2="21"></line>
                 </svg>
-                <span>Windows 11 / 10 (64-bit)</span>
+                <span>Windows 11 / 10</span>
               </div>
               <div class="meta-item">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                   <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
                 </svg>
-                <span>100% Gratuito y Libre de Virus</span>
+                <span>100% Offline • Cero Telemetría</span>
               </div>
             </div>
 
@@ -205,39 +204,27 @@
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
                   <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
                 </svg>
-                <span>WinUI 3 &amp; Carga Ultrarrápida</span>
+                <span>EQ por Dispositivo + FFT</span>
               </div>
               <div class="hero-chip">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
                   <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
                   <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
-                  <line x1="12" y1="19" x2="12" y2="23"></line>
-                  <line x1="8" y1="23" x2="16" y2="23"></line>
                 </svg>
-                <span>Karaoke IA &amp; Stem Crossfade</span>
-              </div>
-              <div class="hero-chip">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                  <path d="M9 18V5l12-2v13"></path>
-                  <circle cx="6" cy="18" r="3"></circle>
-                  <circle cx="18" cy="16" r="3"></circle>
-                </svg>
-                <span>Constelación 2D &amp; Kronatl</span>
+                <span>Karaoke IA 0 ms</span>
               </div>
               <div class="hero-chip">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
                   <circle cx="12" cy="12" r="10"></circle>
                   <circle cx="12" cy="12" r="3"></circle>
                 </svg>
-                <span>WASAPI Exclusive &amp; FLAC</span>
+                <span>WASAPI Bit-Perfect</span>
               </div>
               <div class="hero-chip">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                  <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
-                  <rect x="7" y="7" width="3" height="9"></rect>
-                  <rect x="14" y="7" width="3" height="5"></rect>
+                  <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
                 </svg>
-                <span>Espectro FFT &amp; Multi-Salida</span>
+                <span>Constelación Camelot &amp; Kronatl</span>
               </div>
             </div>
           </div>
@@ -245,52 +232,52 @@
           <!-- Right Mockup Visual (WinUI 3 Window Frame) -->
           <div class="hero-visual">
             <div class="winui-window-frame">
-              <!-- WinUI TitleBar -->
               <div class="winui-titlebar">
                 <div class="titlebar-brand">
-                  <img src="assets/brand/Kaki_Oficial_Blanco.png" alt="Icon">
+                  <img src="assets/brand/Kaki_Oficial_Blanco.png" alt="Icono Kaki EQ" class="logo-dark-theme">
+                  <img src="assets/brand/Kaki_Oficial_Negro.png" alt="Icono Kaki EQ" class="logo-light-theme">
                   <span>Kaki EQ — Music Player</span>
                 </div>
-
-                <div class="titlebar-pill-handle"></div>
-
-                <div class="titlebar-controls">
+                <div class="titlebar-pill-handle" aria-hidden="true"></div>
+                <div class="titlebar-controls" aria-hidden="true">
                   <span class="win-btn min"></span>
                   <span class="win-btn max"></span>
                   <span class="win-btn close"></span>
                 </div>
               </div>
 
-              <!-- Main Application Screenshot View with Interactive Tabs -->
               <div class="winui-body">
-                <img id="heroMainImg" src="assets/screenshots/Home.png" alt="Kaki EQ Interfaz Principal" class="hero-main-img">
+                <img id="heroMainImg" src="assets/screenshots/Home.png" alt="Kaki EQ v2.0.2 Pantalla de Inicio y Kronatl" class="hero-main-img">
+              </div>
 
-                <!-- Interactive Switcher Tabs on the Window -->
-                <div class="window-view-tabs" title="Haz clic para ver las distintas pantallas de Kaki EQ">
-                  <button class="view-tab-btn active" data-view="inicio">Inicio</button>
-                  <button class="view-tab-btn" data-view="ecualizador">Ecualizador</button>
-                  <button class="view-tab-btn" data-view="nowplaying">Letras &amp; Reproductor</button>
-                  <button class="view-tab-btn" data-view="miniplayer">Mini-Player</button>
-                </div>
+              <!-- Responsive Switcher Bar -->
+              <div class="window-view-tabs" role="tablist" aria-label="Vistas previas de Kaki EQ">
+                <button class="view-tab-btn active" type="button" data-view="inicio">Inicio</button>
+                <button class="view-tab-btn" type="button" data-view="ecualizador">EQ + FFT</button>
+                <button class="view-tab-btn" type="button" data-view="nowplaying">Reproductor</button>
+                <button class="view-tab-btn" type="button" data-view="karaoke">Karaoke IA</button>
+                <button class="view-tab-btn" type="button" data-view="constelacion">Constelación</button>
+                <button class="view-tab-btn" type="button" data-view="kronatl">Kronatl</button>
+                <button class="view-tab-btn" type="button" data-view="miniplayer">Mini-Player</button>
               </div>
             </div>
 
             <!-- Floating Mini Player Preview Widget -->
-            <div class="floating-miniplayer-preview">
+            <div class="floating-miniplayer-preview" aria-hidden="true">
               <div class="miniplayer-album-art">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                   <path d="M9 18V5l12-2v13"></path>
                   <circle cx="6" cy="18" r="3"></circle>
                   <circle cx="18" cy="16" r="3"></circle>
                 </svg>
               </div>
               <div class="miniplayer-info">
-                <div class="miniplayer-title">Reproducción en Mini-Player</div>
-                <div class="miniplayer-artist">Modo PiP Compacto</div>
-                <div class="miniplayer-badge">Siempre Visible</div>
+                <div class="miniplayer-title">Mini-reproductor flotante</div>
+                <div class="miniplayer-artist">Lee carpetas directas y carátulas</div>
+                <div class="miniplayer-badge">PiP Siempre Visible</div>
               </div>
               <div class="miniplayer-action">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="var(--accent-primary)">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="var(--accent-primary)">
                   <polygon points="5 3 19 12 5 21 5 3"></polygon>
                 </svg>
               </div>
@@ -301,7 +288,7 @@
     </section>
 
     <!-- ==========================================================================
-         INTERACTIVE 10-BAND DSP EQUALIZER SIMULATOR
+         INTERACTIVE 10-BAND DSP EQUALIZER SIMULATOR + 1024-PT FFT + TARGET OUTPUT
          ========================================================================== -->
     <section id="ecualizador">
       <div class="container">
@@ -310,34 +297,44 @@
             <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
               <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm1 15h-2v-6h2zm0-8h-2V7h2z"/>
             </svg>
-            Motor DSP Paramétrico BASS
+            Simulador DSP en Vivo • Web Audio API
           </div>
-          <h2 class="section-title">Experimenta el Ecualizador Gráfico de 10 Bandas</h2>
+          <h2 class="section-title">Prueba el Ecualizador de 10 Bandas y Espectro FFT</h2>
           <p class="section-subtitle">
-            Ajusta cada una de las 10 frecuencias con precisión quirúrgica (-15 dB a +15 dB). 
-            Observa la curva de respuesta de frecuencia en tiempo real y prueba el audio sintetizado directamente en tu navegador.
+            Para los clavados del audio: 10 filtros <em>peaking</em> paramétricos (-15 a +15 dB), ganancia Preamp, perfiles independientes por dispositivo y espectro FFT en tiempo real. 
+            <strong>Y para el día a día:</strong> dale clic a una mejora rápida o sube cualquier MP3/FLAC tuyo desde tu PC para escucharlo al instante aquí mismo (sin subir nada a internet).
           </p>
         </div>
 
-        <!-- Master Studio Rack -->
         <div class="equalizer-rack-card">
-          <!-- Rack Top Bar: Title, Badge, EQ Switch, Reset & Audio Demo -->
+          <!-- Rack Header -->
           <div class="eq-rack-header">
             <div class="eq-header-left">
-              <h3 class="eq-title">Ecualizador Gráfico DSP</h3>
-              <span class="dsp-badge">10 BANDAS</span>
+              <div class="eq-title-row">
+                <h3 class="eq-title">Ecualizador Gráfico DSP</h3>
+                <span class="dsp-badge">10 BANDAS · BASS DIRECTX</span>
+              </div>
+              <p class="eq-subtitle-inline">Curva spline suavizada + analizador FFT de 1024 puntos (28 Hz – 16.5 kHz)</p>
             </div>
 
             <div class="eq-header-right">
-              <!-- Audio Synthesizer Preview Button -->
-              <button id="btnAudioPreview" class="btn-audio-preview" title="Reproduce un groove musical sintetizado para escuchar el efecto del ecualizador en vivo">
+              <button id="btnAudioPreview" class="btn-audio-preview" type="button" title="Reproduce una base musical para oír el ecualizador y ver el espectro FFT">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
                   <polygon points="5 3 19 12 5 21 5 3"></polygon>
                 </svg>
-                Escuchar Audio Demo con EQ
+                <span>Escuchar Demo con EQ</span>
               </button>
 
-              <!-- EQ Active Toggle Switch -->
+              <label class="btn-upload-audio" for="audioFileInput" title="Carga cualquier canción de tu equipo para ecualizarla localmente en el navegador">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="17 8 12 3 7 8"></polyline>
+                  <line x1="12" y1="3" x2="12" y2="15"></line>
+                </svg>
+                <span>Probar con tu rola</span>
+              </label>
+              <input type="file" id="audioFileInput" accept="audio/*" hidden>
+
               <div class="eq-switch-wrap">
                 <span>EQ Activo</span>
                 <label class="toggle-switch">
@@ -346,88 +343,96 @@
                 </label>
               </div>
 
-              <!-- Reset Button -->
-              <button id="btnResetEq" class="btn-reset-eq" title="Restablecer todas las bandas a 0 dB">
+              <button id="btnResetEq" class="btn-reset-eq" type="button" title="Restablecer perfil actual a 0 dB">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                   <polyline points="1 4 1 10 7 10"></polyline>
                   <polyline points="23 20 23 14 17 14"></polyline>
                   <path d="M20.49 9A9 9 0 0 0 5.64 5.64L1 10m22 4l-4.64 4.36A9 9 0 0 1 3.51 15"></path>
                 </svg>
-                Reiniciar (0 dB)
+                <span>Reiniciar (0 dB)</span>
               </button>
             </div>
           </div>
 
-          <!-- Presets Chip Bar -->
+          <!-- Per-Device DSP Destination Selector (Matches Equalizer_MultiOutPuts.png) -->
+          <div class="eq-target-row">
+            <div class="dsp-target-control">
+              <label for="dspTargetSelect" class="dsp-target-label">Destino DSP:</label>
+              <select id="dspTargetSelect" class="dsp-target-select">
+                <option value="master">🌐 Todas las Salidas (Master)</option>
+                <option value="speakers">🔊 Altavoces (Realtek(R) Audio)</option>
+                <option value="wired">🎧 Auriculares (Cable Hi-Fi)</option>
+                <option value="bluetooth">🔵 Audífonos Bluetooth (Hi-Fi)</option>
+              </select>
+              <span id="audioTrackStatus" class="audio-track-status"></span>
+            </div>
+            <span class="eq-tip-hint">Tip: Cada salida recuerda su propia curva · Doble clic en un slider vuelve a 0 dB</span>
+          </div>
+
+          <!-- Presets Chip Bar (Exact EqualizerViewModel.cs presets) -->
           <div class="eq-presets-bar">
-            <span class="presets-label">Perfiles DSP:</span>
+            <span class="presets-label">Perfiles:</span>
             <ul class="presets-list">
-              <li><button class="preset-chip active" data-preset="plano">Plano (0 dB)</button></li>
-              <li><button class="preset-chip" data-preset="bass">Refuerzo de Bajos</button></li>
-              <li><button class="preset-chip" data-preset="rock">Rock</button></li>
-              <li><button class="preset-chip" data-preset="vocal">Claridad Vocal</button></li>
-              <li><button class="preset-chip" data-preset="treble">Brillo &amp; Aire</button></li>
-              <li><button class="preset-chip" data-preset="club">Club / Dance</button></li>
-              <li><button class="preset-chip" data-preset="pop">Pop</button></li>
-              <li><button class="preset-chip" data-preset="jazz">Jazz</button></li>
+              <li><button class="preset-chip active" type="button" data-preset="plano">Plano</button></li>
+              <li><button class="preset-chip" type="button" data-preset="bass">Bass Boost</button></li>
+              <li><button class="preset-chip" type="button" data-preset="rock">Rock</button></li>
+              <li><button class="preset-chip" type="button" data-preset="pop">Pop</button></li>
+              <li><button class="preset-chip" type="button" data-preset="jazz">Jazz</button></li>
+              <li><button class="preset-chip" type="button" data-preset="voz">Voz / Podcast</button></li>
+              <li><button class="preset-chip" type="button" data-preset="electronica">Electrónica</button></li>
             </ul>
           </div>
 
-          <!-- Real-Time DSP Response Curve Canvas -->
+          <!-- Real-Time DSP Response Curve + FFT Canvas -->
           <div class="dsp-curve-container">
             <div class="curve-markers-row">
               <span>+15 dB</span>
-              <span class="curve-title-badge">Curva de Respuesta de Frecuencia DSP (Spline Suavizado)</span>
+              <span class="curve-title-badge">Curva de Respuesta DSP &amp; Espectro FFT en Tiempo Real</span>
               <span>+15 dB</span>
             </div>
 
-            <canvas id="dspCurveCanvas" height="100"></canvas>
+            <canvas id="dspCurveCanvas" height="112"></canvas>
 
             <div class="curve-markers-row" style="margin-top: 6px; margin-bottom: 0;">
               <span>-15 dB</span>
-              <span>Frecuencias: Sub-graves (32 Hz) &rarr; Medios &rarr; Agudos (16 kHz)</span>
+              <span>Respuesta de Frecuencia (Sub-grave 32 Hz &rarr; Agudo 16 kHz)</span>
               <span>-15 dB</span>
             </div>
           </div>
 
-          <!-- Studio Sliders: Preamp Column + Separator + 10 Bands -->
+          <!-- Studio Sliders: Preamp Column + Divider + 10 Bands -->
           <div class="sliders-studio-grid">
-            <!-- Preamp Gain Column -->
             <div class="preamp-col">
               <span class="preamp-label">PREAMP</span>
-              <div id="preampGainBadge" class="band-db-badge" style="color: var(--accent-primary);">0 dB</div>
-              <div class="vertical-slider-wrapper">
-                <input type="range" id="preampSlider" class="vertical-eq-slider" min="-15" max="15" step="0.5" value="0" orient="vertical">
-              </div>
+              <div id="preampGainBadge" class="band-db-badge">0 dB</div>
+              <div id="preampSliderSlot"></div>
               <span class="slider-freq-label" style="color: var(--text-muted);">Ganancia</span>
             </div>
 
-            <!-- Vertical Divider -->
-            <div class="slider-divider"></div>
+            <div class="slider-divider" aria-hidden="true"></div>
 
-            <!-- The 10 Bands Sliders (Generated via JS) -->
             <div id="bandSlidersRow" class="bands-row">
-              <!-- Dynamically rendered by equalizer-simulator.js -->
+              <!-- Dynamically built by equalizer-simulator.js -->
             </div>
           </div>
 
-          <!-- Quick Tone Enhancement Cards (Matching EqualizerView.xaml cards) -->
+          <!-- Quick Tone Enhancements Cards -->
           <div class="quick-tone-cards-grid">
-            <!-- Bass Boost Card -->
-            <div id="btnEnhanceBass" class="tone-card-btn" role="button" tabindex="0">
+            <button id="btnEnhanceBass" class="tone-card-btn" type="button">
               <div class="tone-icon-pill tone-icon-bass">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                  <path d="M9 18V5l12-2v13"></path>
+                  <circle cx="6" cy="18" r="3"></circle>
+                  <circle cx="18" cy="16" r="3"></circle>
                 </svg>
               </div>
               <div>
                 <span class="tone-card-title">Refuerzo de Bajos</span>
-                <span class="tone-card-desc">+6 dB en 32Hz - 125Hz (Golpe &amp; Sub-Punch)</span>
+                <span class="tone-card-desc">+6 dB en 32Hz – 125Hz (para que retumbe rico sin saturar)</span>
               </div>
-            </div>
+            </button>
 
-            <!-- Vocal Clarity Card -->
-            <div id="btnEnhanceVocal" class="tone-card-btn" role="button" tabindex="0">
+            <button id="btnEnhanceVocal" class="tone-card-btn" type="button">
               <div class="tone-icon-pill tone-icon-vocal">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                   <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
@@ -436,12 +441,11 @@
               </div>
               <div>
                 <span class="tone-card-title">Claridad Vocal</span>
-                <span class="tone-card-desc">+4 dB en 1kHz - 4kHz (Presencia de Voz)</span>
+                <span class="tone-card-desc">+4.5 dB en 1kHz – 4kHz (voces al frente y nítidas)</span>
               </div>
-            </div>
+            </button>
 
-            <!-- Treble Air Card -->
-            <div id="btnEnhanceTreble" class="tone-card-btn" role="button" tabindex="0">
+            <button id="btnEnhanceTreble" class="tone-card-btn" type="button">
               <div class="tone-icon-pill tone-icon-treble">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                   <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
@@ -449,16 +453,16 @@
               </div>
               <div>
                 <span class="tone-card-title">Brillo &amp; Aire</span>
-                <span class="tone-card-desc">+5 dB en 8kHz - 16kHz (Definición Cristalina)</span>
+                <span class="tone-card-desc">+5.5 dB en 8kHz – 16kHz (platillos y detalle cristalino)</span>
               </div>
-            </div>
+            </button>
           </div>
         </div>
       </div>
     </section>
 
     <!-- ==========================================================================
-         CORE FEATURES & HIGHLIGHTS
+         CORE FEATURES & VISUAL SPOTLIGHTS
          ========================================================================== -->
     <section id="funciones">
       <div class="container">
@@ -467,196 +471,71 @@
             <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
               <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
             </svg>
-            Capacidades Excepcionales
+            Ingeniería de Audio + Comodidad Real
           </div>
-          <h2 class="section-title">Diseñado para los Amantes de la Buena Música</h2>
+          <h2 class="section-title">Rigor Audiófilo por Dentro, Pura Magia por Fuera</h2>
           <p class="section-subtitle">
-            Combina la potencia del procesamiento de audio profesional con una interfaz fluida, moderna y respetuosa con los recursos de tu PC.
+            Si te gustan los datos duros (LUFS, FFT, WASAPI, Camelot) te vas a enamorar; y si solo quieres darle play y disfrutar sin complicarte, todo está a un clic.
           </p>
         </div>
 
-        <!-- Features Grid -->
+        <!-- 12 Feature Cards -->
         <div class="features-grid">
-          <!-- Feature 1: Motor BASS DirectX & Crossfade -->
           <div class="feature-card">
             <div class="feature-icon-box feature-icon-purple">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2z"></path>
-                <path d="M12 6v6l4 2"></path>
-              </svg>
-            </div>
-            <h3 class="feature-title">Crossfade Inteligente &amp; Stem Morphing</h3>
-            <p class="feature-desc">
-              Decodificación BASS 32-bit float con Crossfade configurable (1 a 10 s), modo <strong>Stem Morphing</strong> que transiciona bandas por frecuencias y cola infinita inteligente al finalizar cualquier álbum o playlist.
-            </p>
-            <ul class="feature-tag-list">
-              <li class="feature-mini-tag">32-bit Float</li>
-              <li class="feature-mini-tag">Stem Morphing</li>
-              <li class="feature-mini-tag">Cola Infinita</li>
-            </ul>
-          </div>
-
-          <!-- Feature 2: Modo Karaoke con IA de Estudio -->
-          <div class="feature-card">
-            <div class="feature-icon-box feature-icon-teal">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
-                <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
-                <line x1="12" y1="19" x2="12" y2="23"></line>
-                <line x1="8" y1="23" x2="16" y2="23"></line>
-              </svg>
-            </div>
-            <h3 class="feature-title">Modo Karaoke con IA de Estudio</h3>
-            <p class="feature-desc">
-              Motor neuronal bajo demanda que separa voces e instrumental con caché local, permitiendo alternar Karaoke al instante en <strong>0 ms</strong> sin consumir CPU ni batería mientras no lo usas.
-            </p>
-            <ul class="feature-tag-list">
-              <li class="feature-mini-tag">IA Bajo Demanda</li>
-              <li class="feature-mini-tag">Cambio en 0 ms</li>
-              <li class="feature-mini-tag">Caché .kinst</li>
-            </ul>
-          </div>
-
-          <!-- Feature 3: Letras Sincronizadas y Generador LRC -->
-          <div class="feature-card">
-            <div class="feature-icon-box feature-icon-amber">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
-                <polyline points="14 2 14 8 20 8"></polyline>
-                <line x1="16" y1="13" x2="8" y2="13"></line>
-                <line x1="16" y1="17" x2="8" y2="17"></line>
-                <polyline points="10 9 9 9 8 9"></polyline>
-              </svg>
-            </div>
-            <h3 class="feature-title">Letras LRC &amp; Sincronizador en Vivo</h3>
-            <p class="feature-desc">
-              Líricas sincronizadas con escala dinámica de verso activo y asistente interactivo integrado para crear tus propios archivos LRC marcando los tiempos en vivo con la barra espaciadora.
-            </p>
-            <ul class="feature-tag-list">
-              <li class="feature-mini-tag">Asistente LRC</li>
-              <li class="feature-mini-tag">Marcas en Vivo</li>
-              <li class="feature-mini-tag">Karaoke Fullscreen</li>
-            </ul>
-          </div>
-
-          <!-- Feature 4: Salidas de Audio Simultáneas & WASAPI Exclusive -->
-          <div class="feature-card">
-            <div class="feature-icon-box feature-icon-purple">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
-                <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path>
-              </svg>
-            </div>
-            <h3 class="feature-title">Salidas Simultáneas &amp; WASAPI Exclusive</h3>
-            <p class="feature-desc">
-              Transmite hacia múltiples audífonos Bluetooth y bocinas sin desfase, o activa <strong>WASAPI Exclusive</strong> para enviar audio bit-perfect directo al DAC saltando el mezclador de Windows.
-            </p>
-            <ul class="feature-tag-list">
-              <li class="feature-mini-tag">Multi-Dispositivo</li>
-              <li class="feature-mini-tag">WASAPI Exclusive</li>
-              <li class="feature-mini-tag">Audio Virtual</li>
-            </ul>
-          </div>
-
-          <!-- Feature 5: Álbumes Multidisco Estilo Spotify -->
-          <div class="feature-card">
-            <div class="feature-icon-box feature-icon-teal">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                 <circle cx="12" cy="12" r="10"></circle>
                 <circle cx="12" cy="12" r="3"></circle>
               </svg>
             </div>
-            <h3 class="feature-title">Álbumes Multidisco (Estilo Spotify)</h3>
+            <h3 class="feature-title">WASAPI Exclusive (Bit-Perfect)</h3>
             <p class="feature-desc">
-              Divide automáticamente los álbumes de varios discos según sus metadatos, ya sean numéricos (<em>Disco 1, 2, 3</em>) o con nombres personalizados ordenados alfabéticamente y detección de EP / Sencillo / Álbum.
+              Se salta por completo el mezclador y el resampling de Windows para entregar la señal pura directo a tu DAC. Y si solo quieres escuchar sin configurar nada, funciona perfecto en modo estándar desde el primer segundo.
             </p>
             <ul class="feature-tag-list">
-              <li class="feature-mini-tag">Separación por Disco</li>
-              <li class="feature-mini-tag">EP / Sencillo / LP</li>
-              <li class="feature-mini-tag">Álbum &amp; Artista</li>
+              <li class="feature-mini-tag">Bit-Perfect DAC</li>
+              <li class="feature-mini-tag">32-bit Float</li>
+              <li class="feature-mini-tag">Zero Resampling</li>
             </ul>
           </div>
 
-          <!-- Feature 6: Editor de Metadatos, Análisis DSP & .JXL -->
           <div class="feature-card">
-            <div class="feature-icon-box feature-icon-amber">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path>
-                <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"></path>
-              </svg>
-            </div>
-            <h3 class="feature-title">Metadatos, BPM / Clave DSP &amp; .JXL</h3>
-            <p class="feature-desc">
-              Edita etiquetas por canción o álbum completo, analiza e incrusta <strong>BPM y clave Camelot</strong> offline con DSP de alta precisión e incluye carátulas modernas <code>.jxl</code>, <code>.webp</code>, <code>.png</code> y <code>.jpg</code>.
-            </p>
-            <ul class="feature-tag-list">
-              <li class="feature-mini-tag">ID3v2 / Vorbis / MP4</li>
-              <li class="feature-mini-tag">Análisis BPM &amp; Camelot</li>
-              <li class="feature-mini-tag">Soporte .JXL</li>
-            </ul>
-          </div>
-
-          <!-- Feature 7: Espectro FFT & Especificaciones Técnicas -->
-          <div class="feature-card">
-            <div class="feature-icon-box feature-icon-purple">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <div class="feature-icon-box feature-icon-teal">
+              <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                 <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
               </svg>
             </div>
-            <h3 class="feature-title">Espectro FFT en Vivo &amp; Normalización</h3>
+            <h3 class="feature-title">Espectro FFT 1024 pts &amp; -14 LUFS</h3>
             <p class="feature-desc">
-              Analizador de espectro de frecuencias FFT en tiempo real configurable en Ajustes, insignias Hi-Res (profundidad de bits, kbps, dB) y <strong>Normalización de Volumen</strong> automática entre pistas.
+              Transformada Rápida de Fourier Radix-2 de 1024 muestras con ventana Hann (28 Hz – 16.5 kHz) incluso en modo Exclusive, más normalización perceptual a <strong>-14 LUFS</strong> anti-clipping para no andar subiendo y bajando el volumen entre rolas.
             </p>
             <ul class="feature-tag-list">
-              <li class="feature-mini-tag">Espectro FFT</li>
-              <li class="feature-mini-tag">Normalización dB</li>
-              <li class="feature-mini-tag">Insignia Hi-Res</li>
+              <li class="feature-mini-tag">FFT Radix-2 1024</li>
+              <li class="feature-mini-tag">-14 LUFS</li>
+              <li class="feature-mini-tag">Anti-Clipping</li>
             </ul>
           </div>
 
-          <!-- Feature 8: Mini-Player Picture-in-Picture -->
           <div class="feature-card">
-            <div class="feature-icon-box feature-icon-teal">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
-                <line x1="8" y1="21" x2="16" y2="21"></line>
-                <line x1="12" y1="17" x2="12" y2="21"></line>
+            <div class="feature-icon-box feature-icon-amber">
+              <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
               </svg>
             </div>
-            <h3 class="feature-title">Mini-Reproductor Flotante</h3>
+            <h3 class="feature-title">Stem-Morphing Crossfade</h3>
             <p class="feature-desc">
-              Un widget ultracompacto con 3 modos redimensionables que flota sobre cualquier videojuego o programa de trabajo. Controla volumen, pistas y carátulas sin perder foco.
+              Crossfade ajustable (1 a 10 s) con empalme inteligente de frecuencias: separa la voz saliente sobre la base instrumental entrante para hacer transiciones tipo <em>mashup</em> sin choque de bombos ni enredos.
             </p>
             <ul class="feature-tag-list">
-              <li class="feature-mini-tag">Always on Top</li>
-              <li class="feature-mini-tag">3 Tamaños PiP</li>
-              <li class="feature-mini-tag">System Tray</li>
+              <li class="feature-mini-tag">DSP En Vivo</li>
+              <li class="feature-mini-tag">1s – 10s</li>
+              <li class="feature-mini-tag">Cola Infinita</li>
             </ul>
           </div>
 
-          <!-- Feature 9: Arquitectura Fluida & Carga Ultrarrápida -->
-          <div class="feature-card">
-            <div class="feature-icon-box feature-icon-red">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
-                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
-              </svg>
-            </div>
-            <h3 class="feature-title">Carga Ultrarrápida &amp; 100% Offline</h3>
-            <p class="feature-desc">
-              Escaneo paralelo multi-hilo + caché delta incremental que verifica bibliotecas de +2,200 canciones en milisegundos, creación instantánea de playlists, animaciones GPU a 120 FPS y cero telemetría.
-            </p>
-            <ul class="feature-tag-list">
-              <li class="feature-mini-tag">Carga Delta ~15 ms</li>
-              <li class="feature-mini-tag">Playlists Instantáneas</li>
-              <li class="feature-mini-tag">100% Offline</li>
-            </ul>
-          </div>
-
-          <!-- Feature 10 (NEW v2.0): Constelación Armónica Interactiva 2D -->
           <div class="feature-card">
             <div class="feature-icon-box feature-icon-purple">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                 <circle cx="5" cy="18" r="2.5"></circle>
                 <circle cx="12" cy="7" r="2.5"></circle>
                 <circle cx="19" cy="14" r="2.5"></circle>
@@ -664,130 +543,256 @@
                 <line x1="13.8" y1="8.8" x2="17.2" y2="12.2"></line>
               </svg>
             </div>
-            <h3 class="feature-title">Constelación Armónica 2D</h3>
+            <h3 class="feature-title">Constelación Armónica &amp; Automix</h3>
             <p class="feature-desc">
-              Explora toda tu biblioteca en un mapa interactivo de <strong>Rueda Camelot &times; BPM</strong> a 120 FPS: conecta estrellas con un clic para trazar sets armónicos a medida y añádelos directo a tu cola.
+              Mapea tu colección en una galaxia <strong>Rueda Camelot (1–12) &times; BPM</strong>: dibuja tu propia ruta DJ conectando estrellas con el mouse o activa el botón de rayito (Automix) para que Kaki EQ ordene tus rolas por afinidad musical sin desafinar.
             </p>
             <ul class="feature-tag-list">
-              <li class="feature-mini-tag">Mapa Camelot &times; BPM</li>
-              <li class="feature-mini-tag">Rutas Personalizadas</li>
-              <li class="feature-mini-tag">Canvas GPU</li>
+              <li class="feature-mini-tag">Rueda Camelot</li>
+              <li class="feature-mini-tag">Rutas DJ 2D</li>
+              <li class="feature-mini-tag">Automix 1 Clic</li>
             </ul>
           </div>
 
-          <!-- Feature 11 (NEW v2.0): Automix Armónico Inteligente -->
           <div class="feature-card">
             <div class="feature-icon-box feature-icon-teal">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+              <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
+                <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+                <line x1="12" y1="19" x2="12" y2="23"></line>
               </svg>
             </div>
-            <h3 class="feature-title">Automix Armónico Inteligente</h3>
+            <h3 class="feature-title">Karaoke IA en 0 ms + Letras LRC</h3>
             <p class="feature-desc">
-              Actívalo directo desde la barra de reproducción flotante para reordenar dinámicamente las siguientes canciones buscando compatibilidad armónica perfecta y coherencia de BPM sin cortes bruscos.
+              Separación neuronal de stems bajo demanda con caché <code>.kinst</code> (0% consumo en reposo). Pasa de la rola original al instrumental limpio en <strong>0 ms</strong> mientras cantas con letras sincronizadas a pantalla completa y tu propio generador LRC.
             </p>
             <ul class="feature-tag-list">
-              <li class="feature-mini-tag">Mezcla Camelot</li>
-              <li class="feature-mini-tag">Transiciones DJ</li>
-              <li class="feature-mini-tag">Acceso Rápido</li>
+              <li class="feature-mini-tag">Cambio 0 ms</li>
+              <li class="feature-mini-tag">Caché .kinst</li>
+              <li class="feature-mini-tag">Sincronizador LRC</li>
             </ul>
           </div>
 
-          <!-- Feature 12 (NEW v2.0): Kronatl Recap Estacional & Póster -->
           <div class="feature-card">
             <div class="feature-icon-box feature-icon-amber">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+              </svg>
+            </div>
+            <h3 class="feature-title">Multi-Salida + Cable Virtual Windows</h3>
+            <p class="feature-desc">
+              Motor DirectX PCM <em>zero-copy</em> (&lt; 0.5% CPU) para sonar a la vez en bocinas + Bluetooth con retardo y EQ propio por salida. Además, su <strong>Dispositivo Virtual</strong> captura el audio de todo Windows (Spotify, YouTube, juegos) para aplicarles tu EQ.
+            </p>
+            <ul class="feature-tag-list">
+              <li class="feature-mini-tag">&lt; 0.5% CPU</li>
+              <li class="feature-mini-tag">EQ por Audífono</li>
+              <li class="feature-mini-tag">Audio Global</li>
+            </ul>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon-box feature-icon-purple">
+              <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                 <circle cx="12" cy="12" r="10"></circle>
                 <polyline points="12 6 12 12 16 14"></polyline>
               </svg>
             </div>
-            <h3 class="feature-title">Kronatl: Tu Códice Musical &amp; Póster</h3>
+            <h3 class="feature-title">Kronatl: Tu Recap Offline y Póster</h3>
             <p class="feature-desc">
-              Revive tus estaciones sonoras offline (Invierno, Primavera, Verano, Otoño y Anual) en un códice interactivo de 8 historias, guarda el Top 30 en playlist y exporta pósters horizontales 1920&times;1080.
+              No esperes a fin de año ni entregues tus datos a la nube: consulta tus temporadas (Invierno, Primavera, Verano, Otoño y Anual) en un códice de 8 historias, guarda tu Top 30 en playlist y exporta pósters horizontales 1920&times;1080.
             </p>
             <ul class="feature-tag-list">
-              <li class="feature-mini-tag">Códice Interactivo</li>
-              <li class="feature-mini-tag">Póster HD 1080p</li>
-              <li class="feature-mini-tag">Historial Local</li>
+              <li class="feature-mini-tag">Códice Estacional</li>
+              <li class="feature-mini-tag">Póster 1080p</li>
+              <li class="feature-mini-tag">Top 30 Auto</li>
+            </ul>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon-box feature-icon-teal">
+              <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path>
+                <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"></path>
+              </svg>
+            </div>
+            <h3 class="feature-title">Editor Pro de Metadatos, BPM &amp; .JXL</h3>
+            <p class="feature-desc">
+              Edita etiquetas por canción o álbum entero, calcula <strong>BPM y clave Camelot</strong> offline con análisis DSP, sincroniza letras LRC en vivo e incrusta portadas <code>.jxl</code>, <code>.webp</code>, <code>.png</code> o <code>.jpg</code> con relación exacta 1:1 sin recortes.
+            </p>
+            <ul class="feature-tag-list">
+              <li class="feature-mini-tag">TagLibSharp</li>
+              <li class="feature-mini-tag">Portadas 1:1 .JXL</li>
+              <li class="feature-mini-tag">Multidisco Spotify</li>
+            </ul>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon-box feature-icon-red">
+              <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                <line x1="8" y1="21" x2="16" y2="21"></line>
+                <line x1="12" y1="17" x2="12" y2="21"></line>
+              </svg>
+            </div>
+            <h3 class="feature-title">Mini-Player, System Tray &amp; Velocidad</h3>
+            <p class="feature-desc">
+              Escaneo multi-hilo con caché delta que abre +2,270 rolas al instante, Mini-Reproductor flotante con carga directa de carpetas del Explorador, controles SMTC de Windows 11, minimizado a la bandeja y clic-a-reproducción instantáneo.
+            </p>
+            <ul class="feature-tag-list">
+              <li class="feature-mini-tag">Carga Delta ~15 ms</li>
+              <li class="feature-mini-tag">Mini-Player 3 Modos</li>
+              <li class="feature-mini-tag">SMTC &amp; Tray</li>
             </ul>
           </div>
         </div>
 
-        <!-- Spotlight Deep-Dive 1: Karaoke con IA de Estudio & Now Playing -->
+        <!-- Spotlight 1: Karaoke IA + TS Lyrics -->
         <div class="spotlight-container">
           <div class="spotlight-content">
-            <div class="section-tag">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
-                <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
-              </svg>
-              Separación Vocal por IA de Estudio
-            </div>
-            <h3 class="section-title">Modo Karaoke con IA: Calidad de Estudio y Cambio en 0 ms</h3>
+            <div class="section-tag">Karaoke IA &amp; Letras Sincronizadas</div>
+            <h3 class="section-title">Canta a Todo Pulmón con Separación Vocal de Estudio</h3>
             <p class="section-subtitle">
-              A diferencia de los filtros convencionales, Kaki EQ incorpora un motor de Inteligencia Artificial en segundo plano que separa la voz de la pista instrumental conservando intactos los bajos, baterías y arreglos musicales.
+              Olvídate de los trucos viejos de inversión de fase que dejaban la rola hueca. Aquí un modelo neuronal separa los <em>stems</em> vocal e instrumental manteniendo el bajo y la batería intactos, y los guarda en caché <code>.kinst</code> para que alternes en <strong>0 ms</strong>.
             </p>
 
             <ul class="spotlight-points-list">
               <li class="spotlight-point-item">
                 <span class="point-icon">&#10003;</span>
-                <span><strong>Conmutación instantánea (0 ms):</strong> En pantalla completa con letras activas, alterna entre la canción original y el instrumental de estudio sin pausas ni pérdida de posición.</span>
+                <span><strong>Preparación desde clic derecho:</strong> Elige <em>"Preparar Modo Karaoke (Separar con IA)"</em> en cualquier tema o actívalo directo en pantalla completa.</span>
               </li>
               <li class="spotlight-point-item">
                 <span class="point-icon">&#10003;</span>
-                <span><strong>Procesamiento inteligente bajo demanda:</strong> Kaki EQ separa y guarda en caché local <code>.kinst</code> únicamente cuando activas el Modo Karaoke o eliges <em>"Preparar Modo Karaoke (Separar con IA)"</em> con clic derecho, manteniendo 0% carga en arranque.</span>
+                <span><strong>Versos en grande + Badge Hi-Res:</strong> Mira la letra sincronizada brillar al ritmo mientras ves formato, profundidad de bits, kbps, ReplayGain y clave Camelot arriba.</span>
               </li>
               <li class="spotlight-point-item">
                 <span class="point-icon">&#10003;</span>
-                <span><strong>Sincronizador de Letras LRC integrado:</strong> Crea o ajusta marcas de tiempo verso por verso en tiempo real desde el Editor de Metadatos.</span>
+                <span><strong>¿No tiene archivo .lrc?</strong> Ábrelo en el Editor de Metadatos y sincroniza la letra en vivo apretando la barra espaciadora.</span>
               </li>
             </ul>
           </div>
 
           <div class="spotlight-img-wrap">
-            <img src="assets/screenshots/NowPlaying.png?v=2" alt="Pantalla Now Playing, Letras y Modo Karaoke IA Kaki EQ">
+            <img src="assets/screenshots/Karaoke_FullScreen_TS_Lyrics.png" alt="Modo Karaoke IA y Letras Sincronizadas en Pantalla Completa">
           </div>
         </div>
 
-        <!-- Spotlight Deep-Dive 2: Mini-Player & Productividad -->
+        <!-- Spotlight 2: Constelación Armónica 2D & Automix -->
         <div class="spotlight-container spotlight-reverse">
           <div class="spotlight-content">
-            <div class="section-tag">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
-              </svg>
-              Multitarea sin Distracciones
-            </div>
-            <h3 class="section-title">Mini-Reproductor Flotante Picture-in-Picture</h3>
+            <div class="section-tag">Rueda Camelot &times; BPM</div>
+            <h3 class="section-title">Constelación Armónica 2D: Mezcla Como DJ Sin Serlo</h3>
             <p class="section-subtitle">
-              No dejes que tu reproductor consuma toda la pantalla. El mini-player de Kaki EQ ofrece 3 modos de compactación con carátula en alta resolución, barra de progreso y botones táctiles.
+              Cada canción de tu biblioteca se analiza offline (detección de BPM y tonalidad Camelot) y cobra vida como una estrella en este mapa polar interactivo a 120 FPS.
             </p>
 
             <ul class="spotlight-points-list">
               <li class="spotlight-point-item">
                 <span class="point-icon">&#10003;</span>
-                <span><strong>Fijación sobre otras ventanas:</strong> Mantén el control de la música mientras navegas, editas o juegas.</span>
+                <span><strong>Traza tu propia ruta con un clic:</strong> Arrastra o conecta nodos para subir energía (<code>+ Energía</code>), mantener el mood (<code>Flujo</code>) o bajar el ritmo (<code>- Energía</code>).</span>
               </li>
               <li class="spotlight-point-item">
                 <span class="point-icon">&#10003;</span>
-                <span><strong>Minimizado a bandeja del sistema:</strong> Oculta la ventana en el tray icon sin detener la reproducción.</span>
+                <span><strong>Automix Armónico en la barra inferior:</strong> ¿No quieres planear nada? Pícale al rayito y deja que Kaki EQ reordene tu cola buscando transiciones armónicas suaves.</span>
               </li>
               <li class="spotlight-point-item">
                 <span class="point-icon">&#10003;</span>
-                <span><strong>Controles multimedia nativos:</strong> Cambia de tema con las teclas Fn de tu teclado o auriculares.</span>
+                <span><strong>Combinación letal con Stem-Morphing:</strong> Al llegar al final del track, las voces y bases se funden sin cortes incómodos.</span>
               </li>
             </ul>
           </div>
 
           <div class="spotlight-img-wrap">
-            <img src="assets/screenshots/Mini-player_1.png" alt="Mini-reproductor compacto Kaki EQ">
+            <img src="assets/screenshots/Harmonic_Constellation.png" alt="Mapa Constelación Armónica 2D Camelot por BPM en Kaki EQ">
+          </div>
+        </div>
+
+        <!-- Spotlight 3: Kronatl -->
+        <div class="spotlight-container">
+          <div class="spotlight-content">
+            <div class="section-tag">Kronatl · Códice Estacional</div>
+            <h3 class="section-title">Tu Resumen Musical por Temporada (100% Privado)</h3>
+            <p class="section-subtitle">
+              Porque tu música vive en tu disco, tus estadísticas también. <strong>Kronatl</strong> documenta tus estaciones —Invierno, Primavera, Verano, Otoño y Anual— con temática visual propia y precisión audiófila.
+            </p>
+
+            <ul class="spotlight-points-list">
+              <li class="spotlight-point-item">
+                <span class="point-icon">&#10003;</span>
+                <span><strong>Códice interactivo de 8 historias:</strong> Horas escuchadas, himnos repetidos, artista refugio y tu porcentaje real de escucha <em>Lossless / Hi-Res (FLAC / 24-bit)</em>.</span>
+              </li>
+              <li class="spotlight-point-item">
+                <span class="point-icon">&#10003;</span>
+                <span><strong>Playlist Top 30 instantánea:</strong> Convierte el soundtrack de tu temporada en una lista lista para reproducir con un clic.</span>
+              </li>
+              <li class="spotlight-point-item">
+                <span class="point-icon">&#10003;</span>
+                <span><strong>Exporta póster HD 1920&times;1080:</strong> Genera una lámina horizontal impecable para compartir sin exponer tus archivos.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="spotlight-img-wrap">
+            <img src="assets/screenshots/Kronatl.png" alt="Kronatl Recap Estacional y Anual en Kaki EQ">
+          </div>
+        </div>
+
+        <!-- Spotlight 4: Multi-Outputs & Audio Virtual -->
+        <div class="spotlight-container spotlight-reverse">
+          <div class="spotlight-content">
+            <div class="section-tag">Salidas Simultáneas &amp; Audio Virtual</div>
+            <h3 class="section-title">Suena en Todos tus Audífonos a la Vez (y Ecualiza Todo Windows)</h3>
+            <p class="section-subtitle">
+              ¿Quieren escuchar la misma playlist en las bocinas del cuarto y unos audífonos Bluetooth al mismo tiempo? Kaki EQ distribuye PCM por DirectX con consumo menor a <code>0.5% CPU</code>, ajuste de latencia en milisegundos y un perfil de EQ distinto por cada salida.
+            </p>
+
+            <ul class="spotlight-points-list">
+              <li class="spotlight-point-item">
+                <span class="point-icon">&#10003;</span>
+                <span><strong>Perfil DSP por dispositivo:</strong> Dale más graves a tus Bluetooth y mantén planos tus monitores de estudio sin estar moviendo sliders cada vez que cambias.</span>
+              </li>
+              <li class="spotlight-point-item">
+                <span class="point-icon">&#10003;</span>
+                <span><strong>Dispositivo Virtual de Audio Kaki EQ:</strong> Elige <em>Kaki EQ | Audio Virtual</em> en Windows (<code>Win + Ctrl + V</code>) para procesar el sonido de YouTube, navegador o juegos con tu ecualizador y salidas múltiples.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="spotlight-img-wrap">
+            <img src="assets/screenshots/MultiOutputs.png" alt="Salidas de Audio Simultáneas y Dispositivo Virtual en Kaki EQ">
+          </div>
+        </div>
+
+        <!-- Spotlight 5: Mini-Player & Reflow -->
+        <div class="spotlight-container">
+          <div class="spotlight-content">
+            <div class="section-tag">Mini-Reproductor &amp; Flujo Diario</div>
+            <h3 class="section-title">Chiquito Cuando Estás Chambeando, Gigante Cuando Te Inspiras</h3>
+            <p class="section-subtitle">
+              El Mini-Reproductor flotante (Picture-in-Picture) abre carpetas directas desde el Explorador de Windows, muestra tu lista o carátula en 3 vistas limpias y nunca estorba mientras juegas, editas o estudias.
+            </p>
+
+            <ul class="spotlight-points-list">
+              <li class="spotlight-point-item">
+                <span class="point-icon">&#10003;</span>
+                <span><strong>Reflow fluido GPU en v2.0.2:</strong> Redimensiona la ventana o colapsa la barra lateral tipo cápsula con animaciones suaves y portadas 1:1 exactas.</span>
+              </li>
+              <li class="spotlight-point-item">
+                <span class="point-icon">&#10003;</span>
+                <span><strong>Asociación nativa en Windows:</strong> Haz doble clic en cualquier <code>.flac</code>, <code>.mp3</code>, <code>.wav</code> u <code>.opus</code> del Explorador y empieza a sonar en milisegundos.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="spotlight-img-wrap">
+            <img src="assets/screenshots/Mini-player_1.png" alt="Mini-reproductor flotante Kaki EQ junto al Explorador de Windows">
           </div>
         </div>
       </div>
     </section>
 
     <!-- ==========================================================================
-         SCREENSHOT GALLERY & LIGHTBOX
+         COMPLETE 33-SCREENSHOT GALLERY & LIGHTBOX
          ========================================================================== -->
     <section id="galeria">
       <div class="container">
@@ -798,221 +803,457 @@
               <circle cx="8.5" cy="8.5" r="1.5"></circle>
               <polyline points="21 15 16 10 5 21"></polyline>
             </svg>
-            Galería Oficial
+            Galería Oficial Completa · 33 Capturas
           </div>
-          <h2 class="section-title">Explora la Interfaz de Kaki EQ en Detalle</h2>
+          <h2 class="section-title">Cada Pantalla, Cada Menú, Sin Trucos</h2>
           <p class="section-subtitle">
-            Cada rincón de la aplicación ha sido diseñado con esmero para ofrecer estética moderna, fluidez visual y máxima legibilidad.
+            Aquí tienes absolutamente todas las vistas de Kaki EQ v2.0.2 tal como corren en Windows. Filtra por categoría o pícale a cualquier tarjeta para verla en grande con flechas o deslizando el dedo.
           </p>
         </div>
 
         <!-- Category Filters -->
-        <div class="gallery-filter-bar">
-          <button class="filter-btn active" data-filter="all">Todas las Capturas</button>
-          <button class="filter-btn" data-filter="main">Pantalla Principal</button>
-          <button class="filter-btn" data-filter="dsp">Ecualizador DSP</button>
-          <button class="filter-btn" data-filter="mini">Mini-Player</button>
-          <button class="filter-btn" data-filter="library">Biblioteca &amp; Álbumes</button>
-          <button class="filter-btn" data-filter="system">Metadatos &amp; Sistema</button>
+        <div class="gallery-filter-bar" role="tablist" aria-label="Filtrar capturas por categoría">
+          <button class="filter-btn active" type="button" data-filter="all">Todas (33)</button>
+          <button class="filter-btn" type="button" data-filter="main">Principal &amp; Letras (7)</button>
+          <button class="filter-btn" type="button" data-filter="dsp">EQ &amp; FFT (3)</button>
+          <button class="filter-btn" type="button" data-filter="dj">DJ Armónico (2)</button>
+          <button class="filter-btn" type="button" data-filter="library">Biblioteca (7)</button>
+          <button class="filter-btn" type="button" data-filter="metadata">Metadatos &amp; LRC (2)</button>
+          <button class="filter-btn" type="button" data-filter="audio">Salidas &amp; Virtual (2)</button>
+          <button class="filter-btn" type="button" data-filter="mini">Mini-Player &amp; Reflow (4)</button>
+          <button class="filter-btn" type="button" data-filter="system">Windows &amp; Ajustes (6)</button>
         </div>
 
-        <!-- Cards Grid -->
+        <p id="galleryCounter" class="gallery-counter-row"></p>
+
+        <!-- All 33 Official Screenshots Grid -->
         <div class="gallery-grid">
-          <!-- Card 1: Home -->
+          <!-- 1. Home.png -->
           <div class="gallery-card" data-category="main">
             <div class="gallery-img-box">
-              <img src="assets/screenshots/Home.png" alt="Pantalla de Inicio Kaki EQ" loading="lazy">
-              <div class="gallery-hover-overlay">
-                <span class="zoom-badge">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <circle cx="11" cy="11" r="8"></circle>
-                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-                    <line x1="11" y1="8" x2="11" y2="14"></line>
-                    <line x1="8" y1="11" x2="14" y2="11"></line>
-                  </svg>
-                  Ver en Grande
-                </span>
-              </div>
+              <span class="gallery-cat-pill">Principal</span>
+              <img src="assets/screenshots/Home.png" alt="Pantalla de Inicio de Kaki EQ con Kronatl e Historial Musical" loading="lazy">
+              <div class="gallery-hover-overlay"><span class="zoom-badge">Ver en Grande</span></div>
             </div>
             <div class="gallery-meta">
-              <h4 class="gallery-card-title">Pantalla de Inicio &amp; Hero</h4>
-              <p class="gallery-card-desc">Banner de bienvenida con gradiente violeta y acceso rápido a canciones recientes.</p>
+              <h4 class="gallery-card-title">Pantalla de Inicio &amp; Tarjeta Kronatl</h4>
+              <p class="gallery-card-desc">Accesos rápidos, historial musical con portadas 1:1, Mix Kaki recomendado y acceso directo a tu códice estacional.</p>
             </div>
           </div>
 
-          <!-- Card 2: Equalizer -->
+          <!-- 2. NowPlaying.png -->
+          <div class="gallery-card" data-category="main">
+            <div class="gallery-img-box">
+              <span class="gallery-cat-pill">Principal</span>
+              <img src="assets/screenshots/NowPlaying.png" alt="Vista Reproduciendo Ahora con fondo blur dinámico e insignia FLAC" loading="lazy">
+              <div class="gallery-hover-overlay"><span class="zoom-badge">Ver en Grande</span></div>
+            </div>
+            <div class="gallery-meta">
+              <h4 class="gallery-card-title">Reproduciendo Ahora (Inmersivo)</h4>
+              <p class="gallery-card-desc">Fondo ambiental extraído de la carátula, barra flotante y ficha técnica superior (FLAC · bits · kbps · LUFS · clave).</p>
+            </div>
+          </div>
+
+          <!-- 3. Karaoke_FullScreen_TS_Lyrics.png -->
+          <div class="gallery-card" data-category="main">
+            <div class="gallery-img-box">
+              <span class="gallery-cat-pill">Karaoke IA</span>
+              <img src="assets/screenshots/Karaoke_FullScreen_TS_Lyrics.png" alt="Modo Karaoke IA en pantalla completa con letras sincronizadas" loading="lazy">
+              <div class="gallery-hover-overlay"><span class="zoom-badge">Ver en Grande</span></div>
+            </div>
+            <div class="gallery-meta">
+              <h4 class="gallery-card-title">Karaoke IA + Letras Sincronizadas</h4>
+              <p class="gallery-card-desc">Botón Modo Karaoke (Listo) para cambiar a instrumental en 0 ms mientras las letras resaltan verso por verso.</p>
+            </div>
+          </div>
+
+          <!-- 4. Kronatl.png -->
+          <div class="gallery-card" data-category="main">
+            <div class="gallery-img-box">
+              <span class="gallery-cat-pill">Kronatl</span>
+              <img src="assets/screenshots/Kronatl.png" alt="Vista Kronatl con códices de Invierno, Otoño y Anual" loading="lazy">
+              <div class="gallery-hover-overlay"><span class="zoom-badge">Ver en Grande</span></div>
+            </div>
+            <div class="gallery-meta">
+              <h4 class="gallery-card-title">Kronatl · Códices por Estación</h4>
+              <p class="gallery-card-desc">Recaps locales de Invierno, Otoño y Anual con porcentaje Hi-Res/Lossless, visor de historias y playlist Top 30.</p>
+            </div>
+          </div>
+
+          <!-- 5. Queue.png -->
+          <div class="gallery-card" data-category="main">
+            <div class="gallery-img-box is-contain">
+              <span class="gallery-cat-pill">Cola</span>
+              <img src="assets/screenshots/Queue.png" alt="Panel lateral de Cola de Reproducción en Kaki EQ" loading="lazy">
+              <div class="gallery-hover-overlay"><span class="zoom-badge">Ver en Grande</span></div>
+            </div>
+            <div class="gallery-meta">
+              <h4 class="gallery-card-title">Cola de Reproducción Inteligente</h4>
+              <p class="gallery-card-desc">Panel desplegable con reordenamiento manual, limpieza rápida y botón para guardar la cola completa como Playlist.</p>
+            </div>
+          </div>
+
+          <!-- 6. MenuBar.png -->
+          <div class="gallery-card" data-category="main">
+            <div class="gallery-img-box is-contain">
+              <span class="gallery-cat-pill">Navegación</span>
+              <img src="assets/screenshots/MenuBar.png" alt="Menú lateral flotante tipo cápsula de Kaki EQ" loading="lazy">
+              <div class="gallery-hover-overlay"><span class="zoom-badge">Ver en Grande</span></div>
+            </div>
+            <div class="gallery-meta">
+              <h4 class="gallery-card-title">Cápsula Lateral Colapsable</h4>
+              <p class="gallery-card-desc">Menú flotante con bordes violeta Fluent para saltar entre Inicio, Biblioteca, Kronatl, Ecualizador y Salidas de Audio.</p>
+            </div>
+          </div>
+
+          <!-- 7. Right_Click.png -->
+          <div class="gallery-card" data-category="main">
+            <div class="gallery-img-box is-contain">
+              <span class="gallery-cat-pill">Acciones</span>
+              <img src="assets/screenshots/Right_Click.png" alt="Menú contextual con clic derecho sobre canciones" loading="lazy">
+              <div class="gallery-hover-overlay"><span class="zoom-badge">Ver en Grande</span></div>
+            </div>
+            <div class="gallery-meta">
+              <h4 class="gallery-card-title">Menú Contextual con Clic Derecho</h4>
+              <p class="gallery-card-desc">Añade a Favoritos (Yollotl), cola, playlists, abre Metadatos o prepara el Modo Karaoke con IA bajo demanda.</p>
+            </div>
+          </div>
+
+          <!-- 8. Equalizer_DynamicEQ.png -->
           <div class="gallery-card" data-category="dsp">
             <div class="gallery-img-box">
-              <img src="assets/screenshots/Equalizer.png" alt="Ecualizador Gráfico DSP 10 Bandas" loading="lazy">
-              <div class="gallery-hover-overlay">
-                <span class="zoom-badge">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <circle cx="11" cy="11" r="8"></circle>
-                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-                    <line x1="11" y1="8" x2="11" y2="14"></line>
-                    <line x1="8" y1="11" x2="14" y2="11"></line>
-                  </svg>
-                  Ver en Grande
-                </span>
-              </div>
+              <span class="gallery-cat-pill">EQ &amp; FFT</span>
+              <img src="assets/screenshots/Equalizer_DynamicEQ.png" alt="Ecualizador Gráfico DSP 10 Bandas con Espectro FFT en vivo" loading="lazy">
+              <div class="gallery-hover-overlay"><span class="zoom-badge">Ver en Grande</span></div>
             </div>
             <div class="gallery-meta">
-              <h4 class="gallery-card-title">Ecualizador Gráfico DSP</h4>
-              <p class="gallery-card-desc">Rack de 10 bandas con curva de respuesta en tiempo real, preamp y presets.</p>
+              <h4 class="gallery-card-title">Ecualizador DSP 10 Bandas + FFT</h4>
+              <p class="gallery-card-desc">Curva spline en vivo sobre barras del espectro FFT (28 Hz – 16.5 kHz), preamp, presets custom y mejoras rápidas.</p>
             </div>
           </div>
 
-          <!-- Card 3: NowPlaying -->
-          <div class="gallery-card" data-category="main">
+          <!-- 9. Equalizer_MultiOutPuts.png -->
+          <div class="gallery-card" data-category="dsp">
+            <div class="gallery-img-box is-contain">
+              <span class="gallery-cat-pill">EQ por Salida</span>
+              <img src="assets/screenshots/Equalizer_MultiOutPuts.png" alt="Selector Destino DSP para elegir perfil de EQ por dispositivo" loading="lazy">
+              <div class="gallery-hover-overlay"><span class="zoom-badge">Ver en Grande</span></div>
+            </div>
+            <div class="gallery-meta">
+              <h4 class="gallery-card-title">Destino DSP por Dispositivo</h4>
+              <p class="gallery-card-desc">Asigna una curva de ecualización distinta al Master, tus altavoces Realtek, audífonos de cable o Bluetooth.</p>
+            </div>
+          </div>
+
+          <!-- 10. Equalizer_NowPlayingView.png -->
+          <div class="gallery-card" data-category="dsp">
             <div class="gallery-img-box">
-              <img src="assets/screenshots/NowPlaying.png?v=2" alt="Reproductor y Letras Sincronizadas" loading="lazy">
-              <div class="gallery-hover-overlay">
-                <span class="zoom-badge">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <circle cx="11" cy="11" r="8"></circle>
-                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-                    <line x1="11" y1="8" x2="11" y2="14"></line>
-                    <line x1="8" y1="11" x2="14" y2="11"></line>
-                  </svg>
-                  Ver en Grande
-                </span>
-              </div>
+              <span class="gallery-cat-pill">Espectro FFT</span>
+              <img src="assets/screenshots/Equalizer_NowPlayingView.png" alt="Vista Reproduciendo Ahora con visualizador de espectro FFT sobre la barra" loading="lazy">
+              <div class="gallery-hover-overlay"><span class="zoom-badge">Ver en Grande</span></div>
             </div>
             <div class="gallery-meta">
-              <h4 class="gallery-card-title">En Reproducción &amp; Letras</h4>
-              <p class="gallery-card-desc">Vista inmersiva con líricas sincronizadas, carátula y modo karaoke.</p>
+              <h4 class="gallery-card-title">Espectro FFT en Pantalla Completa</h4>
+              <p class="gallery-card-desc">Barras de frecuencia sincronizadas al audio sobre la línea de progreso dentro de la vista Reproduciendo Ahora.</p>
             </div>
           </div>
 
-          <!-- Card 4: Mini-Player 1 -->
-          <div class="gallery-card" data-category="mini">
+          <!-- 11. Harmonic_Constellation.png -->
+          <div class="gallery-card" data-category="dj">
             <div class="gallery-img-box">
-              <img src="assets/screenshots/Mini-player_1.png" alt="Mini-Reproductor Flotante en Escritorio" loading="lazy">
-              <div class="gallery-hover-overlay">
-                <span class="zoom-badge">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <circle cx="11" cy="11" r="8"></circle>
-                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-                    <line x1="11" y1="8" x2="11" y2="14"></line>
-                    <line x1="8" y1="11" x2="14" y2="11"></line>
-                  </svg>
-                  Ver en Grande
-                </span>
-              </div>
+              <span class="gallery-cat-pill">DJ Armónico</span>
+              <img src="assets/screenshots/Harmonic_Constellation.png" alt="Constelación Armónica 2D Rueda Camelot por BPM" loading="lazy">
+              <div class="gallery-hover-overlay"><span class="zoom-badge">Ver en Grande</span></div>
             </div>
             <div class="gallery-meta">
-              <h4 class="gallery-card-title">Mini-Player Flotante</h4>
-              <p class="gallery-card-desc">Widget Picture-in-Picture con información completa y volumen deslizable.</p>
+              <h4 class="gallery-card-title">Constelación Armónica 2D</h4>
+              <p class="gallery-card-desc">180+ estrellas mapeadas por Rueda Camelot y BPM para trazar rutas DJ personalizadas (+ Energía, Flujo, - Energía).</p>
             </div>
           </div>
 
-          <!-- Card 5: Mini-Player 2 (Modo Barra) -->
-          <div class="gallery-card" data-category="mini">
-            <div class="gallery-img-box">
-              <img src="assets/screenshots/Mini-player_2.png" alt="Mini-Player Modo Compacto Horizontal" loading="lazy">
-              <div class="gallery-hover-overlay">
-                <span class="zoom-badge">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <circle cx="11" cy="11" r="8"></circle>
-                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-                    <line x1="11" y1="8" x2="11" y2="14"></line>
-                    <line x1="8" y1="11" x2="14" y2="11"></line>
-                  </svg>
-                  Ver en Grande
-                </span>
-              </div>
+          <!-- 12. Harmonic_Automix.png -->
+          <div class="gallery-card" data-category="dj">
+            <div class="gallery-img-box is-contain">
+              <span class="gallery-cat-pill">Automix</span>
+              <img src="assets/screenshots/Harmonic_Automix.png" alt="Botón de Automix Armónico Inteligente en la barra de reproducción" loading="lazy">
+              <div class="gallery-hover-overlay"><span class="zoom-badge">Ver en Grande</span></div>
             </div>
             <div class="gallery-meta">
-              <h4 class="gallery-card-title">Mini-Player Ultra Compacto</h4>
-              <p class="gallery-card-desc">Diseño minimalista para ocupar el mínimo espacio posible en pantalla.</p>
+              <h4 class="gallery-card-title">Automix Armónico Inteligente</h4>
+              <p class="gallery-card-desc">Botón directo en la barra flotante para reordenar las siguientes pistas por compatibilidad armónica y BPM.</p>
             </div>
           </div>
 
-          <!-- Card 6: Albums -->
+          <!-- 13. Library.png -->
           <div class="gallery-card" data-category="library">
             <div class="gallery-img-box">
-              <img src="assets/screenshots/Album.png" alt="Catálogo de Álbumes en Cuadrícula" loading="lazy">
-              <div class="gallery-hover-overlay">
-                <span class="zoom-badge">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <circle cx="11" cy="11" r="8"></circle>
-                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-                    <line x1="11" y1="8" x2="11" y2="14"></line>
-                    <line x1="8" y1="11" x2="14" y2="11"></line>
-                  </svg>
-                  Ver en Grande
-                </span>
-              </div>
+              <span class="gallery-cat-pill">Biblioteca</span>
+              <img src="assets/screenshots/Library.png" alt="Vista Canciones con búsqueda, clave Camelot y BPM" loading="lazy">
+              <div class="gallery-hover-overlay"><span class="zoom-badge">Ver en Grande</span></div>
             </div>
             <div class="gallery-meta">
-              <h4 class="gallery-card-title">Catálogo de Álbumes</h4>
-              <p class="gallery-card-desc">Organización visual por carátulas con bordes redondeados y tipografía clara.</p>
+              <h4 class="gallery-card-title">Biblioteca de Canciones (+2,270 pistas)</h4>
+              <p class="gallery-card-desc">Listado ultrarrápido con buscador en vivo, ordenamiento y columna de Clave Camelot + BPM a todo color.</p>
             </div>
           </div>
 
-          <!-- Card 7: Artist Detail -->
+          <!-- 14. Album.png -->
           <div class="gallery-card" data-category="library">
             <div class="gallery-img-box">
-              <img src="assets/screenshots/Artist_Detail.png" alt="Vista Detallada de Artista" loading="lazy">
-              <div class="gallery-hover-overlay">
-                <span class="zoom-badge">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <circle cx="11" cy="11" r="8"></circle>
-                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-                    <line x1="11" y1="8" x2="11" y2="14"></line>
-                    <line x1="8" y1="11" x2="14" y2="11"></line>
-                  </svg>
-                  Ver en Grande
-                </span>
-              </div>
+              <span class="gallery-cat-pill">Álbumes</span>
+              <img src="assets/screenshots/Album.png" alt="Catálogo de Álbumes con filtros Sencillos, EP y Álbumes" loading="lazy">
+              <div class="gallery-hover-overlay"><span class="zoom-badge">Ver en Grande</span></div>
             </div>
             <div class="gallery-meta">
-              <h4 class="gallery-card-title">Ficha de Artista</h4>
-              <p class="gallery-card-desc">Discografía completa con canciones más reproducidas y detalles de producción.</p>
+              <h4 class="gallery-card-title">Álbumes, EPs &amp; Sencillos (1:1)</h4>
+              <p class="gallery-card-desc">Clasificación automática entre Todo, Sencillos, EP y Álbumes con portadas cuadradas 1:1 perfectamente encuadradas.</p>
             </div>
           </div>
 
-          <!-- Card 8: Metadata Editor -->
-          <div class="gallery-card" data-category="system">
+          <!-- 15. Album_Detail.png -->
+          <div class="gallery-card" data-category="library">
             <div class="gallery-img-box">
-              <img src="assets/screenshots/Metadata_1.png" alt="Editor de Etiquetas y Metadatos ID3" loading="lazy">
-              <div class="gallery-hover-overlay">
-                <span class="zoom-badge">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <circle cx="11" cy="11" r="8"></circle>
-                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-                    <line x1="11" y1="8" x2="11" y2="14"></line>
-                    <line x1="8" y1="11" x2="14" y2="11"></line>
-                  </svg>
-                  Ver en Grande
-                </span>
-              </div>
+              <span class="gallery-cat-pill">Álbum</span>
+              <img src="assets/screenshots/Album_Detail.png" alt="Vista detallada de Álbum con lista de pistas y claves Camelot" loading="lazy">
+              <div class="gallery-hover-overlay"><span class="zoom-badge">Ver en Grande</span></div>
             </div>
             <div class="gallery-meta">
-              <h4 class="gallery-card-title">Editor de Metadatos</h4>
-              <p class="gallery-card-desc">Edita título, artista, año, género e incrusta carátulas de alta calidad.</p>
+              <h4 class="gallery-card-title">Detalle de Álbum &amp; Multidisco</h4>
+              <p class="gallery-card-desc">Carátula HD, duración total, pistas con clave/BPM, soporte multidisco estilo Spotify y más lanzamientos del artista.</p>
             </div>
           </div>
 
-          <!-- Card 9: Windows Controls & System Integration -->
-          <div class="gallery-card" data-category="system">
+          <!-- 16. Artist.png -->
+          <div class="gallery-card" data-category="library">
             <div class="gallery-img-box">
-              <img src="assets/screenshots/WindowsControls.png" alt="Integración con Controles SMTC de Windows" loading="lazy">
-              <div class="gallery-hover-overlay">
-                <span class="zoom-badge">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <circle cx="11" cy="11" r="8"></circle>
-                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-                    <line x1="11" y1="8" x2="11" y2="14"></line>
-                    <line x1="8" y1="11" x2="14" y2="11"></line>
-                  </svg>
-                  Ver en Grande
-                </span>
-              </div>
+              <span class="gallery-cat-pill">Artistas</span>
+              <img src="assets/screenshots/Artist.png" alt="Directorio de Artistas con avatares circulares y conteo de canciones" loading="lazy">
+              <div class="gallery-hover-overlay"><span class="zoom-badge">Ver en Grande</span></div>
             </div>
             <div class="gallery-meta">
-              <h4 class="gallery-card-title">Integración con el Sistema</h4>
-              <p class="gallery-card-desc">Superposición SMTC oficial de Windows 11 para control desde la barra de tareas.</p>
+              <h4 class="gallery-card-title">Directorio de Artistas</h4>
+              <p class="gallery-card-desc">Explora cientos de intérpretes y creadores con tarjetas redondeadas, búsqueda en vivo y contador de canciones.</p>
+            </div>
+          </div>
+
+          <!-- 17. Artist_Detail.png -->
+          <div class="gallery-card" data-category="library">
+            <div class="gallery-img-box">
+              <span class="gallery-cat-pill">Artista</span>
+              <img src="assets/screenshots/Artist_Detail.png" alt="Ficha de Artista con discografía completa y pistas por álbum" loading="lazy">
+              <div class="gallery-hover-overlay"><span class="zoom-badge">Ver en Grande</span></div>
+            </div>
+            <div class="gallery-meta">
+              <h4 class="gallery-card-title">Ficha de Artista &amp; Discografía</h4>
+              <p class="gallery-card-desc">Total de álbumes, canciones y minutos escuchables; selecciona cualquier disco arriba para ver sus pistas abajo al instante.</p>
+            </div>
+          </div>
+
+          <!-- 18. Playlist.png -->
+          <div class="gallery-card" data-category="library">
+            <div class="gallery-img-box">
+              <span class="gallery-cat-pill">Playlists</span>
+              <img src="assets/screenshots/Playlist.png" alt="Vista de Playlists personalizadas y generadas por Kronatl" loading="lazy">
+              <div class="gallery-hover-overlay"><span class="zoom-badge">Ver en Grande</span></div>
+            </div>
+            <div class="gallery-meta">
+              <h4 class="gallery-card-title">Playlists Instantáneas</h4>
+              <p class="gallery-card-desc">Crea listas a tu gusto con portada propia y conserva tus colecciones automáticas como <em>Kronatl: Otoño 2026</em>.</p>
+            </div>
+          </div>
+
+          <!-- 19. Playlist_Detail.png -->
+          <div class="gallery-card" data-category="library">
+            <div class="gallery-img-box">
+              <span class="gallery-cat-pill">Playlist</span>
+              <img src="assets/screenshots/Playlist_Detail.png" alt="Detalle de Playlist con orden Personalizado, BPM y Armónico" loading="lazy">
+              <div class="gallery-hover-overlay"><span class="zoom-badge">Ver en Grande</span></div>
+            </div>
+            <div class="gallery-meta">
+              <h4 class="gallery-card-title">Orden Armónico y por BPM</h4>
+              <p class="gallery-card-desc">Reordena cualquier playlist con un clic entre <strong>Personalizado</strong>, <strong>BPM</strong> o <strong>Armónico</strong> para sesiones fluidas.</p>
+            </div>
+          </div>
+
+          <!-- 20. Metadata_SingleView.png -->
+          <div class="gallery-card" data-category="metadata">
+            <div class="gallery-img-box">
+              <span class="gallery-cat-pill">Metadatos</span>
+              <img src="assets/screenshots/Metadata_SingleView.png" alt="Editor de Metadatos vista individual con LRC y análisis DSP" loading="lazy">
+              <div class="gallery-hover-overlay"><span class="zoom-badge">Ver en Grande</span></div>
+            </div>
+            <div class="gallery-meta">
+              <h4 class="gallery-card-title">Editor de Metadatos &amp; Sincronizador LRC</h4>
+              <p class="gallery-card-desc">Inspecciona formato (FLAC/Xiph), clave Camelot, BPM, ruta del archivo, reanaliza DSP o abre el sincronizador LRC en vivo.</p>
+            </div>
+          </div>
+
+          <!-- 21. Metadata_AlbumView.png -->
+          <div class="gallery-card" data-category="metadata">
+            <div class="gallery-img-box">
+              <span class="gallery-cat-pill">Metadatos</span>
+              <img src="assets/screenshots/Metadata_AlbumView.png" alt="Editor de Metadatos agrupado por Álbumes, EP y Sencillos" loading="lazy">
+              <div class="gallery-hover-overlay"><span class="zoom-badge">Ver en Grande</span></div>
+            </div>
+            <div class="gallery-meta">
+              <h4 class="gallery-card-title">Edición Masiva por Álbum</h4>
+              <p class="gallery-card-desc">Agrupa automáticamente por Álbum/EP/Sencillo para editar artista de álbum, año, tipo o carátula <code>.jxl</code> de un jalón.</p>
+            </div>
+          </div>
+
+          <!-- 22. MultiOutputs.png -->
+          <div class="gallery-card" data-category="audio">
+            <div class="gallery-img-box">
+              <span class="gallery-cat-pill">Multi-Salida</span>
+              <img src="assets/screenshots/MultiOutputs.png" alt="Panel de Salidas de Audio Simultáneas con DirectX PCM Sync" loading="lazy">
+              <div class="gallery-hover-overlay"><span class="zoom-badge">Ver en Grande</span></div>
+            </div>
+            <div class="gallery-meta">
+              <h4 class="gallery-card-title">Salidas Simultáneas (&lt; 0.5% CPU)</h4>
+              <p class="gallery-card-desc">Controla volumen, retardo (ms) y perfil EQ independiente por cada bocina o audífono Bluetooth al mismo tiempo.</p>
+            </div>
+          </div>
+
+          <!-- 23. Digital_OutPut.png -->
+          <div class="gallery-card" data-category="audio">
+            <div class="gallery-img-box is-contain">
+              <span class="gallery-cat-pill">Audio Virtual</span>
+              <img src="assets/screenshots/Digital_OutPut.png" alt="Dispositivo Virtual de Audio Kaki EQ en selector de salida de Windows 11" loading="lazy">
+              <div class="gallery-hover-overlay"><span class="zoom-badge">Ver en Grande</span></div>
+            </div>
+            <div class="gallery-meta">
+              <h4 class="gallery-card-title">Dispositivo Virtual en Windows 11</h4>
+              <p class="gallery-card-desc">Aparece nativo en <code>Win + Ctrl + V</code> como <em>Kaki EQ | Audio Virtual</em> para ecualizar cualquier app de tu PC.</p>
+            </div>
+          </div>
+
+          <!-- 24. Mini-player_1.png -->
+          <div class="gallery-card" data-category="mini">
+            <div class="gallery-img-box">
+              <span class="gallery-cat-pill">Mini-Player</span>
+              <img src="assets/screenshots/Mini-player_1.png" alt="Mini-reproductor flotante con vista de carpeta y lista de pistas" loading="lazy">
+              <div class="gallery-hover-overlay"><span class="zoom-badge">Ver en Grande</span></div>
+            </div>
+            <div class="gallery-meta">
+              <h4 class="gallery-card-title">Mini-Player + Explorador Directo</h4>
+              <p class="gallery-card-desc">Abre una rola desde el Explorador de Windows y controla toda la carpeta en modo lista flotante sin abrir la app grande.</p>
+            </div>
+          </div>
+
+          <!-- 25. Mini-player_2.png -->
+          <div class="gallery-card" data-category="mini">
+            <div class="gallery-img-box is-contain">
+              <span class="gallery-cat-pill">Mini-Player</span>
+              <img src="assets/screenshots/Mini-player_2.png" alt="Mini-reproductor modo limpio minimalista" loading="lazy">
+              <div class="gallery-hover-overlay"><span class="zoom-badge">Ver en Grande</span></div>
+            </div>
+            <div class="gallery-meta">
+              <h4 class="gallery-card-title">Mini-Player Modo Minimalista</h4>
+              <p class="gallery-card-desc">Interfaz compacta con respaldo elegante cuando el archivo de audio aún no tiene portada incrustada.</p>
+            </div>
+          </div>
+
+          <!-- 26. Mini-player_3.png -->
+          <div class="gallery-card" data-category="mini">
+            <div class="gallery-img-box is-contain">
+              <span class="gallery-cat-pill">Mini-Player</span>
+              <img src="assets/screenshots/Mini-player_3.png" alt="Mini-reproductor mostrando carátula HD del álbum" loading="lazy">
+              <div class="gallery-hover-overlay"><span class="zoom-badge">Ver en Grande</span></div>
+            </div>
+            <div class="gallery-meta">
+              <h4 class="gallery-card-title">Mini-Player Vista Carátula HD</h4>
+              <p class="gallery-card-desc">Alterna entre lista de carpeta y vista carátula con un clic para lucir el arte de tus discos en una esquina.</p>
+            </div>
+          </div>
+
+          <!-- 27. Minimized.png -->
+          <div class="gallery-card" data-category="mini">
+            <div class="gallery-img-box">
+              <span class="gallery-cat-pill">Reflow Fluido</span>
+              <img src="assets/screenshots/Minimized.png" alt="Ventana de Kaki EQ redimensionada demostrando reflow fluido" loading="lazy">
+              <div class="gallery-hover-overlay"><span class="zoom-badge">Ver en Grande</span></div>
+            </div>
+            <div class="gallery-meta">
+              <h4 class="gallery-card-title">Redimensionado &amp; Reflow Fluido (v2.0.2)</h4>
+              <p class="gallery-card-desc">Haz la ventana tan chica como necesites en tu escritorio: los banners, tarjetas y barra se reacomodan a 120 FPS sin cortes.</p>
+            </div>
+          </div>
+
+          <!-- 28. General_Settings.png -->
+          <div class="gallery-card" data-category="system">
+            <div class="gallery-img-box is-contain">
+              <span class="gallery-cat-pill">Ajustes Pro</span>
+              <img src="assets/screenshots/General_Settings.png" alt="Ajustes Generales: Crossfade, Stem-Morphing, -14 LUFS, FFT y WASAPI Exclusive" loading="lazy">
+              <div class="gallery-hover-overlay"><span class="zoom-badge">Ver en Grande</span></div>
+            </div>
+            <div class="gallery-meta">
+              <h4 class="gallery-card-title">Ajustes de Audio Pro &amp; Apariencia</h4>
+              <p class="gallery-card-desc">Activa Modo Oscuro, Crossfade 1–10 s, Stem-Morphing, -14 LUFS, Spectrum FFT y WASAPI Exclusive en un mismo lugar.</p>
+            </div>
+          </div>
+
+          <!-- 29. Settings.png -->
+          <div class="gallery-card" data-category="system">
+            <div class="gallery-img-box is-contain">
+              <span class="gallery-cat-pill">Biblioteca</span>
+              <img src="assets/screenshots/Settings.png" alt="Selección de carpeta de música y re-escaneo en Ajustes" loading="lazy">
+              <div class="gallery-hover-overlay"><span class="zoom-badge">Ver en Grande</span></div>
+            </div>
+            <div class="gallery-meta">
+              <h4 class="gallery-card-title">Carpeta de Música &amp; Re-escaneo</h4>
+              <p class="gallery-card-desc">Apunta a tu carpeta principal o disco externo y actualiza miles de pistas en milisegundos con el caché delta.</p>
+            </div>
+          </div>
+
+          <!-- 30. HideTray.png -->
+          <div class="gallery-card" data-category="system">
+            <div class="gallery-img-box is-contain">
+              <span class="gallery-cat-pill">System Tray</span>
+              <img src="assets/screenshots/HideTray.png" alt="Icono y menú contextual de Kaki EQ en la bandeja del sistema" loading="lazy">
+              <div class="gallery-hover-overlay"><span class="zoom-badge">Ver en Grande</span></div>
+            </div>
+            <div class="gallery-meta">
+              <h4 class="gallery-card-title">Bandeja del Sistema (Segundo Plano)</h4>
+              <p class="gallery-card-desc">Cierra la ventana sin cortar la música: controla Play/Pausa, Siguiente o Anterior directo desde el reloj de Windows.</p>
+            </div>
+          </div>
+
+          <!-- 31. WindowsControls.png -->
+          <div class="gallery-card" data-category="system">
+            <div class="gallery-img-box is-contain">
+              <span class="gallery-cat-pill">Windows 11</span>
+              <img src="assets/screenshots/WindowsControls.png" alt="Controles multimedia nativos SMTC en el panel de Windows 11" loading="lazy">
+              <div class="gallery-hover-overlay"><span class="zoom-badge">Ver en Grande</span></div>
+            </div>
+            <div class="gallery-meta">
+              <h4 class="gallery-card-title">Controles SMTC de Windows 11</h4>
+              <p class="gallery-card-desc">Integración total con el panel rápido, pantalla de bloqueo y teclas multimedia de cualquier teclado o diadema.</p>
+            </div>
+          </div>
+
+          <!-- 32. WindowsDefaultApp.png -->
+          <div class="gallery-card" data-category="system">
+            <div class="gallery-img-box is-contain">
+              <span class="gallery-cat-pill">Sistema</span>
+              <img src="assets/screenshots/WindowsDefaultApp.png" alt="Kaki EQ registrado en Aplicaciones Predeterminadas de Windows" loading="lazy">
+              <div class="gallery-hover-overlay"><span class="zoom-badge">Ver en Grande</span></div>
+            </div>
+            <div class="gallery-meta">
+              <h4 class="gallery-card-title">Asociación Nativa de Formatos</h4>
+              <p class="gallery-card-desc">El instalador registra automáticamente <code>.aac</code>, <code>.flac</code>, <code>.m4a</code>, <code>.mp3</code>, <code>.ogg</code>, <code>.opus</code> y <code>.wav</code>.</p>
+            </div>
+          </div>
+
+          <!-- 33. WindowsDefaultApp_WindowsExplorer.png -->
+          <div class="gallery-card" data-category="system">
+            <div class="gallery-img-box">
+              <span class="gallery-cat-pill">Explorador</span>
+              <img src="assets/screenshots/WindowsDefaultApp_WindowsExplorer.png" alt="Iconos oficiales de Kaki EQ en el Explorador de Archivos de Windows" loading="lazy">
+              <div class="gallery-hover-overlay"><span class="zoom-badge">Ver en Grande</span></div>
+            </div>
+            <div class="gallery-meta">
+              <h4 class="gallery-card-title">Iconos Propios en tu Explorador</h4>
+              <p class="gallery-card-desc">Tus archivos de audio lucen el emblema de Kaki EQ (o su carátula incrustada) y abren directo en el Mini-Player o la app.</p>
             </div>
           </div>
         </div>
@@ -1022,32 +1263,40 @@
     <!-- Fullscreen Lightbox Modal -->
     <div id="lightboxModal" class="lightbox-modal" role="dialog" aria-modal="true" aria-label="Visor de capturas de pantalla">
       <div class="lightbox-dialog">
-        <button id="lightboxCloseBtn" class="lightbox-btn-close" aria-label="Cerrar visor">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <line x1="18" y1="6" x2="6" y2="18"></line>
-            <line x1="6" y1="6" x2="18" y2="18"></line>
-          </svg>
-        </button>
-
-        <!-- Navigation Buttons -->
-        <button id="lightboxPrevBtn" class="lightbox-nav-btn lightbox-prev" aria-label="Captura anterior">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <polyline points="15 18 9 12 15 6"></polyline>
-          </svg>
-        </button>
-
-        <div class="lightbox-img-wrap">
-          <img id="lightboxImg" src="" alt="Captura ampliada">
+        <div class="lightbox-topbar">
+          <span id="lightboxCounterPill" class="lightbox-counter-pill">1 / 33</span>
+          <button id="lightboxCloseBtn" class="lightbox-btn-close" type="button" aria-label="Cerrar visor">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
         </div>
 
-        <button id="lightboxNextBtn" class="lightbox-nav-btn lightbox-next" aria-label="Captura siguiente">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <polyline points="9 18 15 12 9 6"></polyline>
-          </svg>
-        </button>
+        <div class="lightbox-stage">
+          <button id="lightboxPrevBtn" class="lightbox-nav-btn lightbox-prev" type="button" aria-label="Captura anterior">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+          </button>
 
-        <div id="lightboxCaption" class="lightbox-caption-bar">
-          <!-- Text dynamically loaded via main.js -->
+          <div class="lightbox-img-wrap">
+            <img id="lightboxImg" src="" alt="Captura ampliada">
+          </div>
+
+          <button id="lightboxNextBtn" class="lightbox-nav-btn lightbox-next" type="button" aria-label="Captura siguiente">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+        </div>
+
+        <div class="lightbox-footer-bar">
+          <div id="lightboxCaption" class="lightbox-caption-bar"></div>
+          <div class="lightbox-mobile-nav">
+            <button id="lightboxMobilePrev" class="lightbox-mobile-btn" type="button">&larr; Anterior</button>
+            <button id="lightboxMobileNext" class="lightbox-mobile-btn" type="button">Siguiente &rarr;</button>
+          </div>
         </div>
       </div>
     </div>
@@ -1063,20 +1312,19 @@
               <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
               <polyline points="14 2 14 8 20 8"></polyline>
             </svg>
-            Compatibilidad &amp; Arquitectura
+            Ficha Técnica &amp; Compatibilidad
           </div>
-          <h2 class="section-title">Especificaciones Técnicas</h2>
+          <h2 class="section-title">Bajo el Capó: Especificaciones Reales</h2>
           <p class="section-subtitle">
-            Construido para brindar el máximo rendimiento nativo en Windows sin consumo desmedido de memoria.
+            Hecho en nativo para Windows con WinUI 3 y librerías de audio C/C++ para que vuele incluso en equipos modestos.
           </p>
         </div>
 
         <div class="specs-grid">
-          <!-- Formats Support Box -->
           <div class="formats-card">
-            <h3 class="section-title" style="font-size: 1.45rem; margin-bottom: 8px;">Formatos de Audio Compatibles</h3>
+            <h3 class="section-title" style="font-size: 1.4rem; margin-bottom: 8px; text-align: left;">Formatos Soportados de Fábrica</h3>
             <p style="color: var(--text-secondary); font-size: 0.92rem;">
-              Kaki EQ reproduce y asocia de forma nativa todos los códecs de audio estándar de la industria:
+              Desde tus MP3 clásicos hasta archivos maestros Hi-Res sin pérdida, portadas modernas y letras sincronizadas:
             </p>
 
             <div class="formats-badges-grid">
@@ -1086,7 +1334,7 @@
               </div>
               <div class="format-badge-box">
                 <span class="format-name">MP3</span>
-                <span class="format-desc">Hasta 320 kbps</span>
+                <span class="format-desc">CBR / VBR 320k</span>
               </div>
               <div class="format-badge-box">
                 <span class="format-name">WAV</span>
@@ -1094,59 +1342,65 @@
               </div>
               <div class="format-badge-box">
                 <span class="format-name">M4A</span>
-                <span class="format-desc">Apple Lossless / AAC</span>
+                <span class="format-desc">ALAC / AAC</span>
               </div>
               <div class="format-badge-box">
                 <span class="format-name">AAC</span>
-                <span class="format-desc">Advanced Audio</span>
+                <span class="format-desc">Audio Avanzado</span>
               </div>
               <div class="format-badge-box">
                 <span class="format-name">OGG</span>
-                <span class="format-desc">Vorbis Audio</span>
+                <span class="format-desc">Vorbis</span>
               </div>
               <div class="format-badge-box">
                 <span class="format-name">OPUS</span>
-                <span class="format-desc">Ultra Baja Latencia</span>
+                <span class="format-desc">Alta Eficiencia</span>
               </div>
               <div class="format-badge-box">
                 <span class="format-name">WMA</span>
                 <span class="format-desc">Windows Media</span>
               </div>
             </div>
+
+            <div class="extras-pill-row">
+              <span class="extra-spec-chip">Portadas .JXL / .WEBP / .PNG / .JPG (1:1)</span>
+              <span class="extra-spec-chip">Letras .LRC (Sync en Vivo)</span>
+              <span class="extra-spec-chip">Stems IA .KINST (0 ms)</span>
+              <span class="extra-spec-chip">Xiph · ID3v2 · MP4 Tags</span>
+            </div>
           </div>
 
-          <!-- Requirements & Architecture Table -->
           <div class="specs-table-card">
-            <h3 class="section-title" style="font-size: 1.45rem; margin-bottom: 8px;">Requisitos del Sistema</h3>
+            <h3 class="section-title" style="font-size: 1.4rem; margin-bottom: 8px; text-align: left;">Arquitectura &amp; Requisitos</h3>
             <table class="specs-table">
               <tbody>
                 <tr>
                   <td class="specs-prop">Sistema Operativo</td>
-                  <td class="specs-val">Windows 11 o Windows 10 (Compilación 19041 o superior)</td>
-                </tr>
-                <tr>
-                  <td class="specs-prop">Arquitectura</td>
-                  <td class="specs-val">64-bit (x64)</td>
-                </tr>
-                <tr>
-                  <td class="specs-prop">Interfaz Gráfica</td>
-                  <td class="specs-val">WinUI 3 &amp; Windows App SDK (Mica &amp; Acrylic)</td>
+                  <td class="specs-val">Windows 11 o Windows 10 (x64, build 17763 / 19041+)</td>
                 </tr>
                 <tr>
                   <td class="specs-prop">Motor de Audio</td>
-                  <td class="specs-val">BASS Audio DirectX 32-bit Floating Point DSP</td>
+                  <td class="specs-val">BASS DirectX 32-bit Float + NAudio WASAPI Exclusive</td>
                 </tr>
                 <tr>
-                  <td class="specs-prop">Espacio en Disco</td>
-                  <td class="specs-val">~160 MB (Instalador: 72.0 MB)</td>
+                  <td class="specs-prop">Análisis &amp; DSP</td>
+                  <td class="specs-val">EQ 10 bandas por salida · FFT Radix-2 1024 pts · -14 LUFS · Stem-Morphing</td>
                 </tr>
                 <tr>
-                  <td class="specs-prop">Memoria RAM</td>
-                  <td class="specs-val">Mínimo 2 GB (Recomendado 4 GB o más)</td>
+                  <td class="specs-prop">Metadatos e Imagen</td>
+                  <td class="specs-val">TagLibSharp + Magick.NET (JPEG XL, encuadre exacto 1:1)</td>
+                </tr>
+                <tr>
+                  <td class="specs-prop">Interfaz Gráfica</td>
+                  <td class="specs-val">WinUI 3 &amp; Windows App SDK (Mica, Acrylic y composición GPU)</td>
+                </tr>
+                <tr>
+                  <td class="specs-prop">Peso / RAM</td>
+                  <td class="specs-val">Instalador 72.0 MB (~160 MB instalado) · RAM min. 2 GB</td>
                 </tr>
                 <tr>
                   <td class="specs-prop">Desarrollador</td>
-                  <td class="specs-val">CFJyA</td>
+                  <td class="specs-val">CFJyA · 100% Offline &amp; Gratuito</td>
                 </tr>
               </tbody>
             </table>
@@ -1156,26 +1410,26 @@
     </section>
 
     <!-- ==========================================================================
-         DOWNLOAD MASTER HUB & INSTALLATION GUIDE
+         DOWNLOAD MASTER HUB & RELEASE NOTES
          ========================================================================== -->
     <section id="descargar" class="download-hub-section">
       <div class="container">
-        <!-- Master Card -->
         <div class="download-master-card">
           <div class="download-brand-header">
             <div class="download-hero-icon">
-              <img src="assets/brand/Kaki_Oficial_Blanco.png" alt="Kaki EQ Icono Oficial">
+              <img src="assets/brand/Kaki_Oficial_Blanco.png" alt="Kaki EQ Icono Oficial" class="logo-dark-theme">
+              <img src="assets/brand/Kaki_Oficial_Negro.png" alt="Kaki EQ Icono Oficial" class="logo-light-theme">
             </div>
           </div>
 
-          <h2 class="download-heading">Descarga Kaki EQ Gratis</h2>
+          <h2 class="download-heading">Descarga Kaki EQ v2.0.2 Gratis</h2>
           <p class="download-subtext">
-            Lleva tu experiencia musical al siguiente nivel. Descarga la versión oficial 2.0.2 compilada para Windows 11 y 10.
+            Descarga directa, limpia y sin instaladores engañosos. Dale un upgrade serio a cómo suena tu música en Windows.
           </p>
 
           <div class="download-cta-box">
             <a href="downloads/KakiEQ_Setup_v2.0.2.exe" download="KakiEQ_Setup_v2.0.2.exe" class="btn-download-hero" id="btnMainDownload">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
                 <path d="M0 3.449L9.75 2.1v9.451H0m10.949-9.602L24 0v11.4H10.949M0 12.6h9.75v9.451L0 20.699M10.949 12.6H24V24l-12.951-1.801"/>
               </svg>
               <span>Descargar Instalador (72.0 MB)</span>
@@ -1193,7 +1447,7 @@
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                   <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
                 </svg>
-                Instalación Limpia en x64
+                Instalador Limpio x64
               </span>
               <span class="badge-item">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -1210,39 +1464,55 @@
               <span style="font-weight: 700; color: var(--text-muted); text-transform: uppercase;">SHA-256:</span>
               <span id="sha256Code" class="checksum-code">E89DC8E8D3B920EA74B667829E5D0AC8801B27E4328B99353F5CF62C4D727E05</span>
             </div>
-            <button id="btnCopyHash" class="btn-copy-hash" title="Copiar Hash SHA-256 al portapapeles">
+            <button id="btnCopyHash" class="btn-copy-hash" type="button" title="Copiar Hash SHA-256 al portapapeles">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                 <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
                 <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
               </svg>
-              Copiar Hash
+              <span>Copiar Hash</span>
             </button>
           </div>
 
+          <!-- Changelog v2.0.2 -->
+          <div class="release-notes-box">
+            <h3 class="release-notes-title">
+              <span>⚡</span>
+              <span>¿Qué trae de nuevo la v2.0.2?</span>
+            </h3>
+            <ul class="release-notes-grid">
+              <li><span class="release-notes-dot">+</span><span><strong>Portadas 1:1 exactas:</strong> Encuadre limpio sin recortes en Inicio, Álbumes, Historial y Mixes.</span></li>
+              <li><span class="release-notes-dot">+</span><span><strong>Reflow GPU sin trabas:</strong> Redimensiona la ventana o colapsa la barra lateral a 120 FPS fluidos.</span></li>
+              <li><span class="release-notes-dot">+</span><span><strong>Clic-a-reproducción instantáneo:</strong> Latencia eliminada al disparar pistas desde biblioteca o carpeta.</span></li>
+              <li><span class="release-notes-dot">+</span><span><strong>Editor Metadatos &amp; LRC blindado:</strong> Persistencia total de tags, carátulas .jxl y sincronía entre canciones.</span></li>
+              <li><span class="release-notes-dot">+</span><span><strong>Constelación 2D &amp; Automix:</strong> Mapa Camelot &times; BPM y botón rayo para mezclas armónicas.</span></li>
+              <li><span class="release-notes-dot">+</span><span><strong>EQ por salida + FFT 1024 pts:</strong> Curvas independientes por dispositivo y espectro vivo incluso en WASAPI Exclusive.</span></li>
+            </ul>
+          </div>
+
           <!-- 3-Step Installation Guide -->
-          <h3 class="section-title" style="font-size: 1.35rem; margin-bottom: 6px;">Guía de Instalación en 3 Pasos</h3>
+          <h3 class="section-title" style="font-size: 1.32rem; margin-bottom: 6px;">Instálalo en 30 Segundos</h3>
           <div class="install-steps-grid">
             <div class="step-card">
               <div class="step-number">1</div>
               <div>
-                <h4 class="step-title">Descarga el Instalador</h4>
-                <p class="step-desc">Obtén el archivo oficial <code>KakiEQ_Setup_v2.0.2.exe</code> con un solo clic.</p>
+                <h4 class="step-title">Baja el Instalador</h4>
+                <p class="step-desc">Descarga <code>KakiEQ_Setup_v2.0.2.exe</code> y ejecútalo en tu Windows 11 o 10 (64-bit).</p>
               </div>
             </div>
 
             <div class="step-card">
               <div class="step-number">2</div>
               <div>
-                <h4 class="step-title">Ejecuta el Asistente</h4>
-                <p class="step-desc">Sigue las instrucciones en español o inglés y asocia tus formatos de música favoritos.</p>
+                <h4 class="step-title">Asocia tus Audios</h4>
+                <p class="step-desc">Elige Español o Inglés y deja marcada la asociación de <code>.flac</code>, <code>.mp3</code>, <code>.wav</code> y más.</p>
               </div>
             </div>
 
             <div class="step-card">
               <div class="step-number">3</div>
               <div>
-                <h4 class="step-title">¡Disfruta del Sonido!</h4>
-                <p class="step-desc">Abre Kaki EQ desde el escritorio o el menú Inicio y disfruta de tu música con ecualización DSP.</p>
+                <h4 class="step-title">Apunta tu Carpeta y Listo</h4>
+                <p class="step-desc">Selecciona dónde guardas tu música, ajusta tu EQ por audífono si gustas y dale play.</p>
               </div>
             </div>
           </div>
@@ -1253,7 +1523,7 @@
     <!-- ==========================================================================
          FREQUENTLY ASKED QUESTIONS (FAQ)
          ========================================================================== -->
-    <section id="faq" style="padding-top: 20px;">
+    <section id="faq" style="padding-top: 10px;">
       <div class="container">
         <div class="section-header">
           <div class="section-tag">
@@ -1262,100 +1532,81 @@
               <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
               <line x1="12" y1="17" x2="12.01" y2="17"></line>
             </svg>
-            Preguntas Frecuentes
+            Dudas Clásicas
           </div>
-          <h2 class="section-title">¿Tienes Dudas sobre Kaki EQ?</h2>
-          <p class="section-subtitle">Aquí encontrarás respuestas a las dudas más habituales.</p>
+          <h2 class="section-title">Preguntas Frecuentes</h2>
+          <p class="section-subtitle">Lo que casi siempre preguntan antes de instalarlo (spoiler: no pide cuenta ni cobra nada).</p>
         </div>
 
         <div class="faq-container">
-          <!-- FAQ 1 -->
           <div class="faq-item open">
-            <button class="faq-question">
-              <span>¿Kaki EQ es completamente gratuito?</span>
+            <button class="faq-question" type="button">
+              <span>¿De verdad es 100% gratis o tiene funciones bloqueadas de pago?</span>
               <span class="faq-icon">&#9662;</span>
             </button>
             <div class="faq-answer">
               <p>
-                Sí, Kaki EQ es 100% gratuito, sin compras dentro de la aplicación, sin muros de pago y totalmente libre de anuncios publicitarios o rastreadores.
+                Es 100% gratis de verdad. Todas las funciones —el EQ por dispositivo, WASAPI Exclusive, Constelación Armónica, Kronatl, Salidas Simultáneas, Cable Virtual y Karaoke IA— vienen desbloqueadas de fábrica, sin suscripciones ni anuncios.
               </p>
             </div>
           </div>
 
-          <!-- FAQ 2 -->
           <div class="faq-item">
-            <button class="faq-question">
-              <span>¿Qué versiones de Windows son compatibles?</span>
+            <button class="faq-question" type="button">
+              <span>¿Qué diferencia hay entre reproducir normal y activar WASAPI Exclusive?</span>
               <span class="faq-icon">&#9662;</span>
             </button>
             <div class="faq-answer">
               <p>
-                Kaki EQ está optimizado para Windows 11 (con soporte nativo para efectos Mica y Fluent 2), y también es totalmente compatible con Windows 10 (versión 2004 / compilación 19041 o posterior) en arquitectura de 64 bits.
+                En modo normal puedes usar todas las salidas simultáneas (bocinas + Bluetooth) y compartir audio con otras apps. Si tienes un buen DAC o audífonos cableados y quieres exprimir el detalle puro, <strong>WASAPI Exclusive</strong> se salta el mezclador de Windows para entregar el audio <em>bit-perfect</em> directo al hardware (silenciando temporalmente las demás apps mientras lo usas).
               </p>
             </div>
           </div>
 
-          <!-- FAQ 3 -->
           <div class="faq-item">
-            <button class="faq-question">
-              <span>¿Cómo funciona el modo Karaoke por Inteligencia Artificial?</span>
+            <button class="faq-question" type="button">
+              <span>¿El Karaoke con IA consume recursos aunque no esté cantando?</span>
               <span class="faq-icon">&#9662;</span>
             </button>
             <div class="faq-answer">
               <p>
-                Kaki EQ cuenta con un motor neuronal de separación de stems bajo demanda que extrae las voces principales y genera una pista instrumental de estudio (<code>.kinst</code>) conservando baterías, bajos y arreglos intactos. Puedes preparar cualquier canción con clic derecho (<em>"Preparar Modo Karaoke (Separar con IA)"</em>) o activar el botón <strong>Modo Karaoke</strong> en pantalla completa con letras para alternar entre voz e instrumental en <strong>0 ms</strong> sin interrumpir la canción.
+                Para nada. La separación neuronal corre solo bajo demanda cuando tú la pides (con clic derecho o activando el botón en pantalla completa) y guarda el instrumental en caché local <code>.kinst</code>. Así, cuando vuelves a reproducir esa rola, el cambio entre voz e instrumental pasa en <strong>0 ms</strong> sin gastar CPU extra.
               </p>
             </div>
           </div>
 
-          <!-- FAQ 3.5: Multidisco y Salidas Simultáneas -->
           <div class="faq-item">
-            <button class="faq-question">
-              <span>¿Cómo funcionan los Álbumes Multidisco y las Salidas de Audio Simultáneas?</span>
+            <button class="faq-question" type="button">
+              <span>¿Cómo sirve el Dispositivo Virtual para escuchar YouTube o juegos con el EQ de Kaki EQ?</span>
               <span class="faq-icon">&#9662;</span>
             </button>
             <div class="faq-answer">
               <p>
-                Si un álbum tiene varios discos en sus metadatos (ya sean números como <code>1, 2, 3</code> o nombres como <code>Agua, Tierra, Fuego, Viento</code>), Kaki EQ los separa automáticamente por secciones al estilo Spotify y los ordena numérica o alfabéticamente. Además, desde la sección <strong>Salidas de Audio</strong> puedes transmitir música a múltiples audífonos Bluetooth y bocinas al mismo tiempo sin desfase.
+                En la pestaña <strong>Salidas de Audio</strong> registras el dispositivo <em>Kaki EQ | Audio Virtual</em>. Luego abres el selector de sonido de Windows (<code>Win + Ctrl + V</code>) y lo eliges como salida. Desde ese instante, todo lo que suene en tu compu pasa por el ecualizador y las salidas múltiples de Kaki EQ.
               </p>
             </div>
           </div>
 
-          <!-- FAQ 4 -->
           <div class="faq-item">
-            <button class="faq-question">
-              <span>¿Necesito conexión a internet para reproducir mi música?</span>
+            <button class="faq-question" type="button">
+              <span>¿Mis estadísticas de Kronatl o mi música se suben a algún servidor?</span>
               <span class="faq-icon">&#9662;</span>
             </button>
             <div class="faq-answer">
               <p>
-                No. Kaki EQ es un reproductor de música local offline. Puedes reproducir toda tu colección almacenada en tu disco duro, memorias USB o carpetas compartidas sin depender de conexión a internet.
+                Nunca. Kaki EQ es 100% offline: ni tu biblioteca, ni tus portadas, ni el historial de Kronatl ni los análisis de clave Camelot/BPM salen de tu computadora.
               </p>
             </div>
           </div>
 
-          <!-- FAQ 5 -->
           <div class="faq-item">
-            <button class="faq-question">
-              <span>¿Cómo asocio mis archivos .mp3 o .flac para abrirlos directamente con Kaki EQ?</span>
+            <button class="faq-question" type="button">
+              <span>¿Windows Defender o SmartScreen avisa algo al abrir un instalador recién compilado?</span>
               <span class="faq-icon">&#9662;</span>
             </button>
             <div class="faq-answer">
               <p>
-                Durante la instalación con el archivo <code>KakiEQ_Setup_v2.0.2.exe</code>, marca la casilla "Asociar archivos de audio (.mp3, .flac, .wav, .m4a, .aac, .ogg, .opus, .wma)". También puedes configurarlo en los Ajustes de Windows &rarr; Aplicaciones Predeterminadas.
-              </p>
-            </div>
-          </div>
-
-          <!-- FAQ 6: Kronatl, Constelación Armónica & Stem Morphing -->
-          <div class="faq-item">
-            <button class="faq-question">
-              <span>¿Qué incluyen Kronatl, la Constelación Armónica y el Stem Morphing en la v2.0?</span>
-              <span class="faq-icon">&#9662;</span>
-            </button>
-            <div class="faq-answer">
-              <p>
-                <strong>Kronatl</strong> crea tu códice interactivo estacional y anual de escucha de forma 100% offline con exportación de póster HD. La <strong>Constelación Armónica 2D</strong> te permite explorar tu música por clave Camelot y BPM para trazar sets continuos con el <strong>Automix Armónico</strong>, mientras que <strong>Stem Morphing</strong> y <strong>WASAPI Exclusive</strong> elevan las transiciones y la fidelidad al nivel audiófilo. Con la versión <strong>v2.0.2</strong>, además de reproducción instantánea en clic, las portadas muestran su relación exacta 1:1 sin recortes, el redimensionado/menú lateral fluye sin trabas y el editor de metadatos/letras mantiene sincronía total entre canciones.
+                Como es software independiente gratuito sin certificado comercial de pago anual, Windows SmartScreen puede mostrar <em>"Windows protegió su PC"</em> la primera vez. Basta con verificar que el SHA-256 coincida con el publicado arriba (<code>E89DC8E8...4727E05</code>), pulsar <strong>"Más información"</strong> y luego <strong>"Ejecutar de todas formas"</strong>.
               </p>
             </div>
           </div>
@@ -1370,50 +1621,47 @@
   <footer class="app-footer">
     <div class="container">
       <div class="footer-grid">
-        <!-- Col 1: Brand & Info -->
         <div class="footer-brand">
           <div class="footer-logo-row">
-            <img src="assets/brand/Kaki_Oficial_Blanco.png" alt="Kaki EQ Logo" class="footer-logo-img">
+            <img src="assets/brand/Kaki_Oficial_Blanco.png" alt="Kaki EQ Logo" class="footer-logo-img logo-dark-theme">
+            <img src="assets/brand/Kaki_Oficial_Negro.png" alt="Kaki EQ Logo" class="footer-logo-img logo-light-theme">
             <span style="font-size: 1.25rem; font-weight: 800; color: var(--text-primary);">Kaki EQ</span>
             <span class="brand-badge">v2.0.2</span>
           </div>
           <p class="footer-desc">
-            El reproductor multimedia definitivo para Windows 11. Creado con pasión por el audio de alta fidelidad, diseño WinUI 3 y privacidad absoluta.
+            Reproductor multimedia offline para Windows 11 y 10. Hecho con obsesión por el audio limpio, WinUI 3 y respeto absoluto por tu privacidad.
           </p>
-          <div style="display: flex; align-items: center; gap: 10px; margin-top: 8px;">
-            <img src="assets/brand/CY_L_Oficial_Transparente.png" alt="CFJyA" style="width: 32px; height: 32px; opacity: 0.85;">
+          <div style="display: flex; align-items: center; gap: 10px; margin-top: 6px;">
+            <img src="assets/brand/CY_L_Oficial_Transparente.png" alt="CFJyA" style="width: 32px; height: 32px; opacity: 0.88;">
             <span style="font-size: 0.82rem; color: var(--text-muted);">Desarrollado por <strong>CFJyA</strong></span>
           </div>
         </div>
 
-        <!-- Col 2: Navigation Links -->
         <div>
-          <h4 class="footer-col-title">Secciones</h4>
+          <h4 class="footer-col-title">Explora</h4>
           <ul class="footer-links-list">
             <li><a href="#inicio" class="footer-link">Inicio</a></li>
-            <li><a href="#ecualizador" class="footer-link">Ecualizador Gráfico DSP</a></li>
-            <li><a href="#funciones" class="footer-link">Características Principales</a></li>
-            <li><a href="#galeria" class="footer-link">Galería de Capturas</a></li>
-            <li><a href="#especificaciones" class="footer-link">Especificaciones Técnicas</a></li>
+            <li><a href="#ecualizador" class="footer-link">Simulador EQ + FFT</a></li>
+            <li><a href="#funciones" class="footer-link">Funciones Pro &amp; Prácticas</a></li>
+            <li><a href="#galeria" class="footer-link">Galería Completa (33)</a></li>
+            <li><a href="#especificaciones" class="footer-link">Ficha Técnica</a></li>
           </ul>
         </div>
 
-        <!-- Col 3: Downloads & Legal -->
         <div>
           <h4 class="footer-col-title">Descarga &amp; Soporte</h4>
           <ul class="footer-links-list">
             <li><a href="downloads/KakiEQ_Setup_v2.0.2.exe" download="KakiEQ_Setup_v2.0.2.exe" class="footer-link">Descargar KakiEQ_Setup_v2.0.2.exe</a></li>
             <li><a href="#faq" class="footer-link">Preguntas Frecuentes</a></li>
-            <li><a href="#especificaciones" class="footer-link">Requisitos de Windows</a></li>
-            <li><span class="footer-link" style="color: var(--text-muted); cursor: default;">Licencia de Uso Libre</span></li>
+            <li><a href="#especificaciones" class="footer-link">Formatos Soportados</a></li>
+            <li><span class="footer-link" style="color: var(--text-muted); cursor: default;">Uso Libre · 100% Offline</span></li>
           </ul>
         </div>
       </div>
 
-      <!-- Bottom Bar -->
       <div class="footer-bottom-bar">
         <div>
-          &copy; 2026 Kaki EQ. Desarrollado por CFJyA. Todos los derechos reservados.
+          &copy; 2026 Kaki EQ · CFJyA. Todos los derechos reservados.
         </div>
         <a href="#inicio" id="btnBackToTop" class="footer-back-top">
           <span>Volver arriba</span>
