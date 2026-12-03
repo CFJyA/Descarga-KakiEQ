@@ -1,4 +1,4 @@
-# Kaki EQ — Página Web Oficial de Promoción y Descarga (v2.0.2)
+# Kaki EQ — Página Web Oficial de Promoción y Descarga (v2.0.3)
 
 Sitio web responsivo y fluido diseñado con la estética **WinUI 3 / Fluent Design** de **Kaki EQ**, el reproductor offline de alta fidelidad para Windows 11 y 10 con motor DirectX BASS de 32 bits, WASAPI Exclusive bit-perfect, espectro FFT en vivo, Constelación Armónica 2D, Kronatl y Modo Karaoke IA.
 
@@ -21,13 +21,13 @@ Sitio web responsivo y fluido diseñado con la estética **WinUI 3 / Fluent Desi
   - Mockup de ventana WinUI 3 en el Hero con 7 pestañas (*Inicio*, *EQ + FFT*, *Reproductor*, *Karaoke IA*, *Constelación*, *Kronatl*, *Mini-Player*).
   - Galería completa con las **33 capturas oficiales**, filtros por categoría, encuadre sin recortes para widgets/menús compactos y visor modal Lightbox con soporte táctil (swipe) y teclado.
 
-- **Hub de Descarga Directa Oficial (v2.0.2):**
-  - Instalador: `downloads/KakiEQ_Setup_v2.0.2.exe` (`72.0 MB`, x64).
+- **Hub de Descarga Directa Oficial (v2.0.3):**
+  - Instalador: `downloads/KakiEQ_Setup_v2.0.3.exe` (`72.5 MB`, x64).
   - Verificación de integridad **SHA-256** copiable con un clic:
     ```text
-    E89DC8E8D3B920EA74B667829E5D0AC8801B27E4328B99353F5CF62C4D727E05
+    B654455D2BC84E06107EF549FF590410047E77C5E1566CABC139536ACADD6074
     ```
-  - Notas de lanzamiento de la versión `v2.0.2`, ficha técnica y preguntas frecuentes.
+  - Notas de lanzamiento de la versión `v2.0.3`, ficha técnica y preguntas frecuentes.
 
 ---
 
@@ -42,9 +42,9 @@ Descarga-KakiEQ/
 │   └── main.js                    # Tema, Hero tabs, galería, lightbox swipe y animaciones
 ├── assets/
 │   ├── brand/                     # Logotipos blanco/negro oficiales, CFJyA y favicon
-│   └── screenshots/               # 33 capturas oficiales actualizadas de Kaki EQ v2.0.2
+│   └── screenshots/               # 33 capturas oficiales actualizadas de Kaki EQ
 └── downloads/
-    └── KakiEQ_Setup_v2.0.2.exe    # Instalador oficial para Windows (x64)
+    └── KakiEQ_Setup_v2.0.3.exe    # Instalador oficial para Windows (x64)
 ```
 
 ---

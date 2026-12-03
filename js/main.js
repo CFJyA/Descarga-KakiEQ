@@ -1,5 +1,5 @@
 /**
- * KAKI EQ - Main Application Scripts (v2.0.2)
+ * KAKI EQ - Main Application Scripts (v2.0.3)
  * Theme switcher, hero preview tabs, 33-screenshot gallery filter + swipe lightbox,
  * FAQ accordion, SHA-256 copy with fallback, scroll reveal & scroll spy.
  */
@@ -115,7 +115,7 @@
   }
 
   /**
-   * Hero preview window view switcher tabs (updated for all v2.0.2 screens)
+   * Hero preview window view switcher tabs (updated for all v2.0.3 screens)
    */
   function setupHeroViewTabs() {
     if (!heroViewTabs.length || !heroMainImg) return;
@@ -123,7 +123,7 @@
     const viewImages = {
       inicio: {
         src: 'assets/screenshots/Home.png',
-        alt: 'Kaki EQ v2.0.2 Pantalla de Inicio y Kronatl'
+        alt: 'Kaki EQ v2.0.3 Pantalla de Inicio y Kronatl'
       },
       ecualizador: {
         src: 'assets/screenshots/Equalizer_DynamicEQ.png',

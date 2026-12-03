@@ -1,5 +1,5 @@
 /**
- * KAKI EQ - Interactive 10-Band DSP Equalizer Simulator (v2.0.2)
+ * KAKI EQ - Interactive 10-Band DSP Equalizer Simulator (v2.0.3)
  * Real-time Web Audio API processing, 1024-pt FFT spectrum analyzer,
  * Catmull-Rom DSP curve canvas, per-device DSP target profiles,
  * custom WinUI 3 vertical sliders, synth demo & local audio playback.
